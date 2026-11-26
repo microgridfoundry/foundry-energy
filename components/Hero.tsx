@@ -1,35 +1,35 @@
 export default function Hero() {
   return (
-    <div className="bg-gradient-to-br from-blue-50 to-indigo-100 py-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
-            The Foundry
-          </h1>
-          <p className="text-xl sm:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto text-balance">
-            Building community energy infrastructure
-          </p>
-          <p className="text-lg text-gray-700 mb-10 max-w-2xl mx-auto">
-            We are a Community Interest Company helping local community energy
-            companies in{" "}
-            <span className="whitespace-nowrap">England and Wales</span>{" "}
-            build and run smart local energy systems, and keep more of what they
-            earn.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="#contact"
-              className="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition duration-200"
-            >
-              Get in touch
-            </a>
-            <a
-              href="#projects"
-              className="border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-50 transition duration-200"
-            >
-              Our projects
-            </a>
-          </div>
+    <div className="relative isolate overflow-hidden bg-gray-900">
+      <img
+        src="/wlce-droneshot.jpg"
+        alt="Water Lilies, a community-owned smart local energy system in Bristol, from the air"
+        className="absolute inset-0 -z-10 h-full w-full object-cover"
+      />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-gray-900/10" />
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[min(70vh,720px)] flex flex-col justify-end pb-16 pt-40">
+        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white max-w-3xl text-balance">
+          Building community energy infrastructure
+        </h1>
+        <p className="mt-5 text-xl text-gray-100 max-w-2xl text-balance">
+          We help community energy companies in{" "}
+          <span className="whitespace-nowrap">England and Wales</span>{" "}
+          build and run smart local energy systems, and keep more of what they
+          earn.
+        </p>
+        <div className="mt-8 flex flex-col sm:flex-row gap-4">
+          <a
+            href="/projects"
+            className="bg-white text-gray-900 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition duration-200 text-center"
+          >
+            See our projects
+          </a>
+          <a
+            href="/contact"
+            className="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white/10 transition duration-200 text-center"
+          >
+            Get in touch
+          </a>
         </div>
       </div>
     </div>

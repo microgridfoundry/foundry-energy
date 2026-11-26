@@ -11,7 +11,7 @@ type Project = {
 const projects: Project[] = [
   {
     name: "Water Lilies Community",
-    image: "/wlce-droneshot.png",
+    image: "/wlce-droneshot.jpg",
     alt: "Water Lilies Community - Aerial view of sustainable homes",
     description:
       "A 33-home sustainable development in Bristol with 120kW solar, 444kWh battery storage and 7 EV charge points, sharing its energy through a local smart grid owned by the community.",
@@ -115,19 +115,23 @@ function ProjectCard({ project }: { project: Project }) {
   );
 }
 
-export default function Communities() {
+export default function Communities(
+  { showHeading = true }: { showHeading?: boolean },
+) {
   return (
     <div id="projects" className="py-16 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-            Our projects
-          </h2>
-          <p className="text-xl text-gray-600 text-balance">
-            Building community energy initiatives across{" "}
-            <span className="whitespace-nowrap">England and Wales</span>
-          </p>
-        </div>
+        {showHeading && (
+          <div className="text-center mb-12">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+              Our projects
+            </h2>
+            <p className="text-xl text-gray-600 text-balance">
+              Building community energy initiatives across{" "}
+              <span className="whitespace-nowrap">England and Wales</span>
+            </p>
+          </div>
+        )}
 
         <div className="grid md:grid-cols-2 gap-8">
           {projects.map((project) => (

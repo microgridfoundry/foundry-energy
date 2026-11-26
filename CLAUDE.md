@@ -122,7 +122,11 @@ To set a page's status code, return `page(undefined, { status })` from a handler
 ```
 routes/           # File-system based routing
   api/contact.ts  # Contact form API endpoint (Resend email)
-  index.tsx       # Homepage (composes components)
+  index.tsx       # Homepage: photo hero, project cards, offer tiles, CTA band
+  projects.tsx    # Our projects
+  what-we-do.tsx  # The four offers + who we work with
+  impact.tsx      # Our impact (qualitative)
+  about.tsx       # Mission + who we are
   contact.tsx     # Contact page
   debug.tsx       # Debug/diagnostics page
   _404.tsx        # Not-found page (returns HTTP 404)

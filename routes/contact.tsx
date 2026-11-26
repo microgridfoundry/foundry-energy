@@ -1,4 +1,5 @@
 import { PageProps } from "fresh";
+import { Head } from "fresh/runtime";
 import Nav from "../components/Nav.tsx";
 import Footer from "../components/Footer.tsx";
 import ContactForm from "../islands/ContactForm.tsx";
@@ -6,6 +7,9 @@ import ContactForm from "../islands/ContactForm.tsx";
 export default function ContactPage(_props: PageProps) {
   return (
     <>
+      <Head>
+        <title>Get in touch | The Foundry</title>
+      </Head>
       <Nav />
       <div className="min-h-screen bg-white">
         {/* Hero Section */}

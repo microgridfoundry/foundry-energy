@@ -1,0 +1,62 @@
+import { offers } from "./WhatWeDo.tsx";
+
+/** Homepage summary of the four offers: one line each, linking to /what-we-do. */
+export default function OfferTiles() {
+  return (
+    <div className="py-16 bg-gray-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">
+            What we do
+          </h2>
+          <a
+            href="/what-we-do"
+            className="text-blue-600 font-semibold hover:text-blue-700"
+          >
+            How we work →
+          </a>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {offers.map((offer, i) => (
+            <a
+              key={offer.title}
+              href="/what-we-do"
+              className={offer.lead
+                ? "block p-6 rounded-xl bg-blue-600 text-white shadow-lg hover:bg-blue-700 transition"
+                : "block p-6 rounded-xl bg-white shadow hover:shadow-md transition"}
+            >
+              <div
+                className={offer.lead
+                  ? "w-9 h-9 rounded-full bg-white text-blue-600 font-bold flex items-center justify-center mb-4"
+                  : "w-9 h-9 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mb-4"}
+              >
+                {i + 1}
+              </div>
+              <h3
+                className={offer.lead
+                  ? "text-lg font-bold mb-2"
+                  : "text-lg font-semibold text-gray-900 mb-2"}
+              >
+                {offer.title}
+              </h3>
+              <p className={offer.lead ? "text-blue-50" : "text-gray-600"}>
+                {offer.short}
+              </p>
+            </a>
+          ))}
+        </div>
+        <p className="mt-10 text-gray-700">
+          Every project is measured on what it does for people: clean energy for
+          low-income homes, household savings and value kept in the community.
+          {" "}
+          <a
+            href="/impact"
+            className="text-blue-600 font-semibold hover:text-blue-700 whitespace-nowrap"
+          >
+            Our impact →
+          </a>
+        </p>
+      </div>
+    </div>
+  );
+}

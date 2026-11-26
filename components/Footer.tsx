@@ -21,15 +21,15 @@ export default function Footer() {
             <ul className="space-y-2">
               <li>
                 <a
-                  href="/#who-we-are"
+                  href="/about"
                   className="text-gray-300 hover:text-white transition duration-200"
                 >
-                  Who we are
+                  About
                 </a>
               </li>
               <li>
                 <a
-                  href="/#projects"
+                  href="/projects"
                   className="text-gray-300 hover:text-white transition duration-200"
                 >
                   Our projects
@@ -37,7 +37,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="/#contact"
+                  href="/contact"
                   className="text-gray-300 hover:text-white transition duration-200"
                 >
                   Get in touch

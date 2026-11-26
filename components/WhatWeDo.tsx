@@ -1,40 +1,48 @@
-const offers = [
+export const offers = [
   {
     title: "Paying for outcomes",
+    short: "Impact funders pay for clean energy that reaches low-income homes.",
     lead: true,
     body:
       "Impact funders and grant makers want clean energy to reach the households that need it most. We deliver it and report the benefit, so they pay for real outcomes in low-income communities. That funding keeps our costs down, so the communities we serve pay less and keep more of what their energy earns.",
   },
   {
     title: "Running energy communities",
+    short: "Day-to-day operation of the community's energy company.",
     body:
       "Day-to-day operation of a community's energy company: metering, billing, compliance and suppliers. We take on the management so volunteers and directors don't have to.",
   },
   {
     title: "Battery optimisation",
+    short: "Active battery trading, with the value staying local.",
     body:
       "Community batteries earn when they are actively managed. We trade them for the community, with most of the value staying in the community.",
   },
   {
     title: "Project development, advice and training",
+    short: "Modelling, planning and delivery, plus training.",
     body:
       "Modelling, planning and delivery to get smart local energy projects built, using the Simtricity platform, with advice and training that builds the community's own skills.",
   },
 ];
 
-export default function WhatWeDo() {
+export default function WhatWeDo(
+  { showHeading = true }: { showHeading?: boolean },
+) {
   return (
     <div id="what-we-do" className="py-16 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-            What we do
-          </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Four ways we make community energy work, for the communities that
-            own it and the funders who back it.
-          </p>
-        </div>
+        {showHeading && (
+          <div className="text-center mb-12">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+              What we do
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Four ways we make community energy work, for the communities that
+              own it and the funders who back it.
+            </p>
+          </div>
+        )}
 
         <div className="grid md:grid-cols-3 gap-8 mb-16">
           {offers.map((offer, i) => (
