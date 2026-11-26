@@ -5,8 +5,8 @@ export default function CtaBand() {
       <img
         src="/hazelmead-ev-chargers.jpg"
         alt="A car-club electric car charging at Hazelmead's community EV chargers"
-        className="absolute inset-0 h-full w-full object-cover"
-        style={{ objectPosition: "center 60%" }}
+        className="cut-photo-cta"
+        style={{ objectPosition: "30% 55%" }}
       />
       <div className="cut-panel-cta absolute inset-0 bg-brand" />
       <div className="wrap relative z-10 py-24">

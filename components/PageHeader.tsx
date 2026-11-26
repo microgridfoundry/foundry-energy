@@ -19,7 +19,7 @@ export default function PageHeader(
       <img
         src={image}
         alt={alt}
-        className="absolute inset-0 h-full w-full object-cover"
+        className="cut-photo"
         style={{ objectPosition: position }}
       />
       <div className="cut-panel absolute inset-0 bg-ink" />

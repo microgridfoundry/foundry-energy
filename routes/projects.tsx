@@ -21,7 +21,7 @@ export default function Page() {
         intro="Capital deployed and run with communities across England and Wales."
         image="/hazelmead-energy-centre.jpg"
         alt="Hazelmead's community battery compound beside its EV chargers"
-        position="center 45%"
+        position="center"
       />
       <Communities showHeading={false} />
       <CtaBand />

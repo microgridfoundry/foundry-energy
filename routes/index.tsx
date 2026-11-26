@@ -6,6 +6,7 @@ import PayingForOutcomes from "../components/PayingForOutcomes.tsx";
 import Communities from "../components/Communities.tsx";
 import OfferTiles from "../components/OfferTiles.tsx";
 import CtaBand from "../components/CtaBand.tsx";
+import PhotoBand from "../components/PhotoBand.tsx";
 
 export default function Home() {
   return (
@@ -23,6 +24,7 @@ export default function Home() {
       <Hero />
       <PayingForOutcomes slant />
       <Communities />
+      <PhotoBand />
       <OfferTiles />
       <CtaBand />
       <Footer />

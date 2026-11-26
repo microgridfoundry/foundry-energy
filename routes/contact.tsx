@@ -16,7 +16,7 @@ export default function ContactPage() {
         intro="Talk to us about the outcomes you want your capital to achieve. Community energy groups are welcome to get in touch too."
         image="/hazelmead-people.jpg"
         alt="The Hazelmead project team on site in hard hats and hi-vis"
-        position="85% 30%"
+        position="center 30%"
       />
       <section className="py-20">
         <div className="wrap grid lg:grid-cols-2 gap-12">

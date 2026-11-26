@@ -22,7 +22,7 @@ export default function Page() {
         intro="A not-for-profit Community Interest Company putting impact capital to work with communities."
         image="/hazelmead-people.jpg"
         alt="The Hazelmead project team on site in hard hats and hi-vis"
-        position="85% 30%"
+        position="center 30%"
       />
       <Mission />
       <Team />

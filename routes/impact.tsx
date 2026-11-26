@@ -22,7 +22,7 @@ export default function Page() {
         intro="Measurable, attributable outcomes, reported to investors and communities for the life of each investment."
         image="/hazelmead-ev-chargers.jpg"
         alt="A car-club electric car charging at Hazelmead's community EV chargers"
-        position="center 60%"
+        position="25% 55%"
         slantRoom
       />
       <PayingForOutcomes slant outcome />

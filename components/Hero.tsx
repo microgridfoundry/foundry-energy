@@ -4,7 +4,7 @@ export default function Hero() {
       <img
         src="/wlce-droneshot.jpg"
         alt="Water Lilies from the air: terraced homes with solar roofs"
-        className="absolute inset-0 h-full w-full object-cover"
+        className="cut-photo"
       />
       <div className="cut-panel absolute inset-0 bg-ink" />
       <div className="cut-strike absolute inset-0 bg-sun" />
