@@ -1,18 +1,13 @@
 export default function Mission() {
   return (
-    <div id="mission" className="py-16 bg-white">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-10">
-          <p className="text-sm font-semibold uppercase tracking-wider text-blue-600 mb-3">
-            Our mission
-          </p>
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 text-balance">
-            We help impact investors achieve lasting outcomes by putting their
-            capital to work in clean energy with the communities that have the
-            most to gain.
-          </h2>
-        </div>
-        <div className="space-y-5 text-lg text-gray-700 leading-relaxed">
+    <section id="mission" className="bg-white py-24">
+      <div className="wrap">
+        <h2 className="text-ink font-bold tracking-tight leading-[1.04] text-[clamp(30px,3.8vw,52px)] max-w-[20em]">
+          We help impact investors achieve lasting outcomes by putting their
+          capital to work in clean energy with the communities that have the
+          most to gain.
+        </h2>
+        <div className="mt-14 grid md:grid-cols-2 gap-x-16 gap-y-6 text-lg leading-relaxed">
           <p>
             We are focused on one thing: securing impact capital from a small
             group of investors and managing its deployment with communities,
@@ -37,13 +32,13 @@ export default function Mission() {
             many community energy projects struggle to secure investment, stall
             before they start, or never earn the money they could.
           </p>
-          <p className="font-semibold text-gray-900">
+          <p className="font-semibold text-ink">
             The Foundry exists to remove these barriers: giving impact capital a
             reliable route into community energy, and making projects easier to
             finance, simpler to deliver and more profitable.
           </p>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

@@ -7,7 +7,7 @@ import Communities from "../components/Communities.tsx";
 
 export default function Page() {
   return (
-    <div className="min-h-screen flex flex-col bg-white">
+    <div className="relative min-h-screen flex flex-col bg-white">
       <Head>
         <title>Our projects | The Foundry</title>
         <meta
@@ -17,10 +17,11 @@ export default function Page() {
       </Head>
       <Nav />
       <PageHeader
-        title="Our projects"
+        title="Building community energy infrastructure"
         intro="Capital deployed and run with communities across England and Wales."
-        image="/hazelmead-people.jpg"
-        position="center 35%"
+        image="/hazelmead-energy-centre.jpg"
+        alt="Hazelmead's community battery compound beside its EV chargers"
+        position="center 45%"
       />
       <Communities showHeading={false} />
       <CtaBand />

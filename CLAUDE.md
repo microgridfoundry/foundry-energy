@@ -191,6 +191,25 @@ copy:
 - Keep place names unbroken where they could wrap
   (`<span className="whitespace-nowrap">England and Wales</span>`).
 
+## Design
+
+Brand tokens come from `~/operators/mgf/_brand/foundry-slides/tokens` and live
+in `static/styles.css` (`@theme`): `ink` navy, `brand` blue, `sun` yellow,
+`paper`, `mist`; Titillium Web for headings (`font-display`), Inter for body.
+Fonts are served from `static/fonts/`.
+
+- Every page opens with a dark photo header (`Hero` or `PageHeader`): a navy
+  panel cut on the bolt's diagonal (`.cut-panel`) with a yellow sliver
+  (`.cut-strike`). `Nav` sits over it, so a new page needs one of these headers.
+- The business model is the solid yellow `PayingForOutcomes` band; `slant` cuts
+  its top edge and the section above needs `.slant-room`.
+- Projects are full-bleed photo/colour halves with large figures; sequences use
+  big numerals under a thick coloured rule (`Steps`).
+- Colour is used as solid blocks, not gradients or soft cards. Photos lead.
+- Photo masters and their sources: `_assets_src/README.md`.
+- `static/mock/` holds the three design mocks (A, B, C) that led here; C was
+  chosen 2026-11-26. Delete before a PR.
+
 ## Links
 
 - Platform links ("Learn More", "Powered by") go to https://simtricity.ai —

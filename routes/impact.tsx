@@ -8,7 +8,7 @@ import PayingForOutcomes from "../components/PayingForOutcomes.tsx";
 
 export default function Page() {
   return (
-    <div className="min-h-screen flex flex-col bg-white">
+    <div className="relative min-h-screen flex flex-col bg-white">
       <Head>
         <title>Our impact | The Foundry</title>
         <meta
@@ -21,14 +21,12 @@ export default function Page() {
         title="Our impact"
         intro="Measurable, attributable outcomes, reported to investors and communities for the life of each investment."
         image="/hazelmead-ev-chargers.jpg"
+        alt="A car-club electric car charging at Hazelmead's community EV chargers"
         position="center 60%"
+        slantRoom
       />
-      <div className="pt-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <PayingForOutcomes />
-        </div>
-      </div>
-      <Impact showHeading={false} />
+      <PayingForOutcomes slant outcome />
+      <Impact />
       <CtaBand />
       <Footer />
     </div>

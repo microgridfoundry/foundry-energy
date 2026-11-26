@@ -1,42 +1,49 @@
 /**
- * The Foundry's business model and the outcome it pays for, in one box.
- * Told in words, never prices (see CLAUDE.md). Shared by /how-we-work and
- * /impact so the wording stays identical; the caller sets the width.
+ * The business model, in solid yellow. Told in words, never prices (see
+ * CLAUDE.md). Shared by the homepage, /how-we-work and /impact.
+ * `slant` cuts the top edge on the diagonal and overlaps the section above
+ * (which needs .slant-room).
  */
-export default function PayingForOutcomes() {
+export default function PayingForOutcomes(
+  { slant = false, outcome = false }: { slant?: boolean; outcome?: boolean },
+) {
   return (
-    <div
+    <section
       id="paying-for-outcomes"
-      className="rounded-2xl bg-blue-600 text-white shadow-lg p-8 sm:p-10"
+      className={`relative z-20 bg-sun text-ink pb-20 ${
+        slant ? "slant-top" : "pt-20"
+      }`}
     >
-      <p className="text-sm font-semibold uppercase tracking-wider text-blue-200 mb-2">
-        Our business model
-      </p>
-      <h3 className="text-2xl sm:text-3xl font-bold mb-4">
-        Paying for outcomes
-      </h3>
-      <p className="text-lg text-blue-50 mb-3">
-        Impact investors and grant makers want clean energy to reach the
-        communities that need it most. We deliver it, measure it in megawatt
-        hours and report the benefit, so they pay for real outcomes: each
-        megawatt hour of clean energy delivered to communities that have the
-        most to gain.
-      </p>
-      <p className="text-lg text-blue-50">
-        That funding keeps our costs down, so the communities we serve pay less
-        and keep more of what their energy earns.
-      </p>
-
-      <div className="mt-8 pt-6 border-t border-white/25">
-        <h4 className="text-xl font-bold mb-2">
-          The outcome: clean energy where it matters most
-        </h4>
-        <p className="text-blue-50">
-          Megawatt hours of clean, locally generated energy delivered to
-          communities that have the most to gain, often left out of the energy
-          transition.
-        </p>
+      <div className="wrap grid lg:grid-cols-[1.2fr_1fr] gap-10 lg:gap-16 items-end">
+        <h2 className="font-bold leading-none tracking-tight text-[clamp(38px,5.4vw,76px)]">
+          Investors pay for outcomes. Communities keep more.
+        </h2>
+        <div className="text-lg font-medium space-y-3.5">
+          <p>
+            Impact investors and grant makers pay for each megawatt hour of
+            clean energy delivered to communities that have the most to gain. We
+            deliver it, measure it and report it.
+          </p>
+          <p>
+            That funding keeps our costs down, so communities pay less and keep
+            more of what their energy earns.
+          </p>
+        </div>
       </div>
-    </div>
+      {outcome && (
+        <div className="wrap mt-12">
+          <div className="border-t-2 border-ink pt-6 grid lg:grid-cols-[1.2fr_1fr] gap-4 lg:gap-16">
+            <h3 className="text-2xl sm:text-3xl font-bold">
+              The outcome: clean energy where it matters most
+            </h3>
+            <p className="text-lg font-medium">
+              Megawatt hours of clean, locally generated energy delivered to
+              communities that have the most to gain, often left out of the
+              energy transition.
+            </p>
+          </div>
+        </div>
+      )}
+    </section>
   );
 }

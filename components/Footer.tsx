@@ -1,85 +1,62 @@
+import Logo from "./Logo.tsx";
+
+const links = [
+  { href: "/projects", label: "Our projects" },
+  { href: "/how-we-work", label: "How we work" },
+  { href: "/impact", label: "Our impact" },
+  { href: "/about", label: "About" },
+  { href: "/contact", label: "Get in touch" },
+];
+
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid md:grid-cols-4 gap-8">
-          <div className="md:col-span-2">
-            <h3 className="text-2xl font-bold mb-4">The Foundry</h3>
-            <p className="text-gray-300 mb-4 max-w-md">
-              A Community Interest Company putting impact capital to work with
-              communities, powered by the Simtricity platform.
-            </p>
-            <p className="text-gray-400 text-sm">
-              © 2026 MICROGRID FOUNDRY LIMITED (CIC), TRADING AS THE
-              FOUNDRY<br />
-              Company number 11780032
-            </p>
-          </div>
-
-          <div>
-            <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
-            <ul className="space-y-2">
-              <li>
-                <a
-                  href="/about"
-                  className="text-gray-300 hover:text-white transition duration-200"
-                >
-                  About
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/projects"
-                  className="text-gray-300 hover:text-white transition duration-200"
-                >
-                  Our projects
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/contact"
-                  className="text-gray-300 hover:text-white transition duration-200"
-                >
-                  Get in touch
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="text-lg font-semibold mb-4">Legal</h4>
-            <ul className="space-y-2">
-              <li>
-                <a
-                  href="#"
-                  className="text-gray-300 hover:text-white transition duration-200"
-                >
-                  Privacy Policy
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-gray-300 hover:text-white transition duration-200"
-                >
-                  Terms of Service
-                </a>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <div className="border-t border-gray-800 mt-8 pt-8 text-center">
-          <p className="text-gray-400">
-            Powered by{" "}
-            <a
-              href="https://simtricity.ai"
-              className="text-blue-400 hover:text-blue-300 transition duration-200"
-            >
-              Simtricity Energy Communities platform
-            </a>
+    <footer className="bg-ink text-[#c7cfdf] text-sm">
+      <div className="wrap py-14 grid md:grid-cols-[1.4fr_1fr_1fr] gap-10">
+        <div>
+          <Logo small />
+          <p className="mt-4 max-w-[38ch]">
+            A not-for-profit Community Interest Company putting impact capital
+            to work with communities.
           </p>
         </div>
+        <ul className="space-y-2.5">
+          {links.map((l) => (
+            <li key={l.href}>
+              <a href={l.href} className="hover:text-white hover:underline">
+                {l.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <ul className="space-y-2.5">
+          <li>
+            <a href="#" className="hover:text-white hover:underline">
+              Privacy Policy
+            </a>
+          </li>
+          <li>
+            <a href="#" className="hover:text-white hover:underline">
+              Terms of Service
+            </a>
+          </li>
+          <li>
+            Powered by the{" "}
+            <a
+              href="https://simtricity.ai"
+              className="text-white underline underline-offset-4"
+            >
+              Simtricity platform
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div className="wrap pb-10">
+        <p className="border-t border-white/15 pt-6 text-[13px]">
+          © 2026 Microgrid Foundry Limited (CIC),{" "}
+          <span className="whitespace-nowrap">trading as the Foundry.</span>
+          {" "}
+          Company number 11780032.
+        </p>
       </div>
     </footer>
   );
