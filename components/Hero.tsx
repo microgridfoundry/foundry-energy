@@ -9,26 +9,25 @@ export default function Hero() {
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-gray-900/90 via-gray-900/40 to-gray-900/10" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[min(70vh,720px)] flex flex-col justify-end pb-16 pt-40">
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white max-w-3xl text-balance">
-          Building community energy infrastructure
+          Impact capital, working for local communities
         </h1>
         <p className="mt-5 text-xl text-gray-100 max-w-2xl text-balance">
-          We help community energy companies in{" "}
-          <span className="whitespace-nowrap">England and Wales</span>{" "}
-          build and run smart local energy systems, and keep more of what they
-          earn.
+          The Foundry is a Community Interest Company. We secure impact capital
+          and manage its deployment in clean energy with communities that have
+          the most to gain, so the outcomes last.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row gap-4">
           <a
-            href="/projects"
+            href="/contact"
             className="bg-white text-gray-900 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition duration-200 text-center"
           >
-            See our projects
+            Work with us
           </a>
           <a
-            href="/contact"
+            href="/projects"
             className="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white/10 transition duration-200 text-center"
           >
-            Get in touch
+            See our projects
           </a>
         </div>
       </div>

@@ -18,7 +18,7 @@ export default function Page() {
       <Nav />
       <PageHeader
         title="Our impact"
-        intro="What we measure and report, for every community we serve."
+        intro="Measurable, attributable outcomes, reported to investors and communities for the life of each investment."
         image="/hazelmead-ev-chargers.jpg"
         position="center 60%"
       />

@@ -17,7 +17,7 @@ const projects: Project[] = [
       "A 33-home sustainable development in Bristol with 120kW solar, 444kWh battery storage and 7 EV charge points, sharing its energy through a local smart grid owned by the community.",
     place: "Bristol, UK",
     website: "https://www.waterlilies.energy/",
-    roles: ["Project development", "Running the energy community"],
+    roles: ["Developing the project", "Running the community energy company"],
   },
   {
     name: "Hazelmead Development",
@@ -28,9 +28,9 @@ const projects: Project[] = [
     place: "Bridport, UK",
     website: "https://www.hazelmead.energy/",
     roles: [
-      "Project development",
-      "Running the energy community",
-      "Battery optimisation",
+      "Developing the project",
+      "Running the community energy company",
+      "Optimising the battery",
     ],
   },
 ];
@@ -124,10 +124,10 @@ export default function Communities(
         {showHeading && (
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-              Our projects
+              Building community energy infrastructure
             </h2>
             <p className="text-xl text-gray-600 text-balance">
-              Building community energy initiatives across{" "}
+              Capital deployed and run with communities across{" "}
               <span className="whitespace-nowrap">England and Wales</span>
             </p>
           </div>

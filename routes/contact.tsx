@@ -23,9 +23,8 @@ export default function ContactPage(_props: PageProps) {
                 We'd love to hear from you
               </h1>
               <p className="text-xl text-gray-600">
-                Get in touch to discuss your project. Whether you run a
-                community energy company, are starting one, or fund clean energy
-                for communities, we'd love to hear from you.
+                Talk to us about the outcomes you want your capital to achieve.
+                Community energy groups are welcome to get in touch too.
               </p>
             </div>
           </div>

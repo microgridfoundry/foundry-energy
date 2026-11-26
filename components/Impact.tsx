@@ -1,8 +1,8 @@
 const measures = [
   {
-    title: "Clean energy for low-income homes",
+    title: "Clean energy where it matters most",
     body:
-      "Clean, locally generated energy reaching the households most often left behind by the energy transition.",
+      "Clean, locally generated energy for communities that have the most to gain, often left out of the energy transition.",
     lead: true,
   },
   {
@@ -42,7 +42,7 @@ export default function Impact(
               Our impact
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              What we measure and report, for every community we serve.
+              Outcomes we measure and report to investors and communities.
             </p>
           </div>
         )}

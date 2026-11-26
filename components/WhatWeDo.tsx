@@ -1,28 +1,31 @@
 export const offers = [
   {
-    title: "Paying for outcomes",
-    short: "Impact funders pay for clean energy that reaches low-income homes.",
+    title: "Partner with impact investors",
+    short: "Agree the outcomes their capital should achieve.",
     lead: true,
     body:
-      "Impact funders and grant makers want clean energy to reach the households that need it most. We deliver it and report the benefit, so they pay for real outcomes in low-income communities. That funding keeps our costs down, so the communities we serve pay less and keep more of what their energy earns.",
+      "We work with a small group of impact investors whose goals go beyond financial return: lower carbon, lower energy bills, less poverty, regeneration. Together we agree the outcomes their capital should achieve.",
   },
   {
-    title: "Running energy communities",
-    short: "Day-to-day operation of the community's energy company.",
+    title: "Develop projects with communities",
+    short: "Clean energy projects owned locally, where it matters most.",
+    lead: false,
     body:
-      "Day-to-day operation of a community's energy company: metering, billing, compliance and suppliers. We take on the management so volunteers and directors don't have to.",
+      "We find and develop projects with the communities that have the most to gain: renewables, batteries, electrification and smart local energy systems, owned locally through a community energy company.",
   },
   {
-    title: "Battery optimisation",
-    short: "Active battery trading, with the value staying local.",
+    title: "Run them for the long term",
+    short: "Day-to-day operation and battery optimisation.",
+    lead: false,
     body:
-      "Community batteries earn when they are actively managed. We trade them for the community, with most of the value staying in the community.",
+      "We operate each community energy company day to day (metering, billing, compliance and suppliers) and optimise its batteries, so the value stays in the community.",
   },
   {
-    title: "Project development, advice and training",
-    short: "Modelling, planning and delivery, plus training.",
+    title: "Report lasting outcomes",
+    short: "Measurable, attributable outcomes for the life of the investment.",
+    lead: false,
     body:
-      "Modelling, planning and delivery to get smart local energy projects built, using the Simtricity platform, with advice and training that builds the community's own skills.",
+      "We report measurable, attributable outcomes to investors and communities for the life of each investment.",
   },
 ];
 
@@ -30,52 +33,33 @@ export default function WhatWeDo(
   { showHeading = true }: { showHeading?: boolean },
 ) {
   return (
-    <div id="what-we-do" className="py-16 bg-gray-50">
+    <div id="how-we-work" className="py-16 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {showHeading && (
-          <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-              What we do
+          <div className="text-center mb-6">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">
+              How we work
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Four ways we make community energy work, for the communities that
-              own it and the funders who back it.
-            </p>
           </div>
         )}
+        <p className="text-xl text-gray-700 max-w-3xl mx-auto text-center mb-12">
+          We are focused on one thing: securing impact capital and managing its
+          deployment with communities, from first project to lasting outcomes.
+        </p>
 
-        <div className="grid md:grid-cols-3 gap-8 mb-16">
+        <ol className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
           {offers.map((offer, i) => (
-            <div
-              key={offer.title}
-              className={offer.lead
-                ? "md:col-span-3 p-8 rounded-2xl bg-blue-600 text-white shadow-lg"
-                : "p-8 rounded-2xl bg-white shadow"}
-            >
-              <div
-                className={offer.lead
-                  ? "w-10 h-10 rounded-full bg-white text-blue-600 font-bold flex items-center justify-center mb-4"
-                  : "w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mb-4"}
-              >
+            <li key={offer.title} className="p-8 rounded-2xl bg-white shadow">
+              <div className="w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mb-4">
                 {i + 1}
               </div>
-              <h3
-                className={offer.lead
-                  ? "text-2xl font-bold mb-3"
-                  : "text-xl font-semibold text-gray-900 mb-3"}
-              >
+              <h3 className="text-xl font-semibold text-gray-900 mb-3">
                 {offer.title}
               </h3>
-              <p
-                className={offer.lead
-                  ? "text-lg text-blue-50 max-w-4xl"
-                  : "text-gray-600"}
-              >
-                {offer.body}
-              </p>
-            </div>
+              <p className="text-gray-600">{offer.body}</p>
+            </li>
           ))}
-        </div>
+        </ol>
 
         {/* Who we work with */}
         <div className="bg-white rounded-2xl shadow p-8 max-w-4xl mx-auto">
@@ -83,14 +67,21 @@ export default function WhatWeDo(
             Who we work with
           </h3>
           <p className="text-gray-700 mb-3">
-            Our customers are local community energy companies in{" "}
-            <span className="whitespace-nowrap">England and Wales</span>:
-            community benefit societies, co-operatives and Community Interest
-            Companies, each rooted in a place.
+            <span className="font-semibold">Impact investors:</span>{" "}
+            a small group of investors who want their capital to deliver lasting
+            outcomes for people and places.
+          </p>
+          <p className="text-gray-700 mb-3">
+            <span className="font-semibold">Communities:</span>{" "}
+            each project is owned locally by a community energy company
+            (community benefit societies, co-operatives and Community Interest
+            Companies) in{" "}
+            <span className="whitespace-nowrap">England and Wales</span>.
           </p>
           <p className="text-gray-700">
-            Local authorities and housing associations are welcome to work with
-            us alongside a community energy group.
+            <span className="font-semibold">Partners:</span>{" "}
+            local authorities and housing associations join us alongside the
+            communities they serve.
           </p>
         </div>
       </div>

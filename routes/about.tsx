@@ -13,13 +13,13 @@ export default function Page() {
         <title>About us | The Foundry</title>
         <meta
           name="description"
-          content="The Foundry is a Community Interest Company helping communities build and manage renewable energy projects."
+          content="The Foundry is a Community Interest Company. We secure impact capital and manage its deployment in clean energy with communities that have the most to gain, so the outcomes last."
         />
       </Head>
       <Nav />
       <PageHeader
         title="About the Foundry"
-        intro="A Community Interest Company helping communities build and manage renewable energy projects."
+        intro="A Community Interest Company putting impact capital to work with communities."
         image="/hazelmead-people.jpg"
         position="center 35%"
       />

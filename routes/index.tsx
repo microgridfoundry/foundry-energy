@@ -10,10 +10,12 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
       <Head>
-        <title>The Foundry | Building community energy infrastructure</title>
+        <title>
+          The Foundry | Impact capital, working for local communities
+        </title>
         <meta
           name="description"
-          content="The Foundry is a Community Interest Company helping local community energy companies in England and Wales build and run smart local energy systems, and keep more of what they earn."
+          content="The Foundry is a Community Interest Company. We secure impact capital and manage its deployment in clean energy with communities that have the most to gain, so the outcomes last."
         />
       </Head>
       <Nav />

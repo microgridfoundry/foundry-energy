@@ -9,7 +9,7 @@ const people = [
     name: "Anna Hickman",
     role: "Partnerships and funding",
     line:
-      "Works with community energy groups and impact funders to get projects funded, built and delivered.",
+      "Works with impact investors and community energy groups to secure capital and get projects delivered.",
   },
 ];
 
@@ -22,11 +22,11 @@ export default function Team() {
             Who we are
           </h2>
           <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-            The Foundry is a Community Interest Company. Our purpose is to help
-            communities own, run and benefit from their local energy, and what
-            we earn serves that purpose. Our platform supplier is Simtricity,
-            whose software runs the metering, billing and battery trading for
-            the communities we serve.
+            The Foundry is a Community Interest Company. Our purpose is to put
+            impact capital to work for communities, and what we earn serves that
+            purpose. Our platform supplier is Simtricity, whose software runs
+            the metering, billing and battery trading for the communities we
+            serve.
           </p>
         </div>
         <div className="grid sm:grid-cols-2 gap-6">

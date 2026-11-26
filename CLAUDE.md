@@ -124,7 +124,7 @@ routes/           # File-system based routing
   api/contact.ts  # Contact form API endpoint (Resend email)
   index.tsx       # Homepage: photo hero, project cards, offer tiles, CTA band
   projects.tsx    # Our projects
-  what-we-do.tsx  # The four offers + who we work with
+  how-we-work.tsx # How we work (four steps) + who we work with
   impact.tsx      # Our impact (qualitative)
   about.tsx       # Mission + who we are
   contact.tsx     # Contact page
@@ -161,14 +161,22 @@ copy:
   in the footer company line ("…trading as The Foundry").
 - What we help build: **smart local energy systems**. Water Lilies and Hazelmead
   may still be described in their own terms (smart grid, local grid).
-- **Who we serve** (Damon, 2026-11-26): the direct customer is the local
-  community energy company (community benefit societies, co-ops, CICs) in
-  **England and Wales**. Local authorities and housing associations appear only
-  as partners working alongside a community energy group.
-- **What we do**: the four offers, **paying for outcomes first** (impact funders
-  pay for clean energy reaching low-income homes, so communities pay less and
-  keep more), then running energy communities, battery optimisation, and project
-  development, advice and training.
+- **Mission** (Damon, 2026-11-26): "We help impact investors achieve lasting
+  outcomes by putting their capital to work in clean energy with the communities
+  that have the most to gain." Homepage headline: "Impact capital, working for
+  local communities".
+- **Model**: the Foundry is focused on one thing — securing impact capital from
+  a small group of investors and managing its deployment with communities. Say
+  it positively; never list what we don't do. **How we work** is one story in
+  four steps: partner with impact investors; develop projects with communities;
+  run them for the long term (operation, battery optimisation); report lasting
+  outcomes.
+- **Who**: impact investors are who we serve; communities (community energy
+  companies in **England and Wales**) own the projects and keep the benefit;
+  local authorities and housing associations are partners alongside them.
+- **Words for beneficiaries**: "communities that have the most to gain", or
+  "often left out of the energy transition". Not "low income", "left behind" or
+  "vulnerable".
 - **No prices, and no numbers about future plans** (targets, scale, MWh,
   turnover). Those go to funders in private PDFs; the site makes the qualitative
   case. Facts about projects we already run (homes, kW, kWh, EV points,
@@ -176,7 +184,7 @@ copy:
 - **CIC**: the site says the Foundry _is_ a Community Interest Company. Until
   Companies House registers the conversion, this wording is **prev only** — do
   not deploy it to prod before then.
-- Mission and context text come from Anna's 19 Nov 2026 document
+- The context paragraphs on /about come from Anna's 19 Nov 2026 document
   (`~/operators/mgf/_business_model/sources/`).
 - Keep place names unbroken where they could wrap
   (`<span className="whitespace-nowrap">England and Wales</span>`).
@@ -185,8 +193,8 @@ copy:
 
 - Platform links ("Learn More", "Powered by") go to https://simtricity.ai —
   simtricity.io no longer resolves.
-- In-page links in shared components (Nav, Footer) must use `/#anchor`, not
-  `#anchor`, so they work from `/contact`.
+- Nav and footer link to pages (/projects, /how-we-work, /impact, /about,
+  /contact), not in-page anchors.
 - Open item: footer "Privacy Policy" and "Terms of Service" link to `#` — no
   pages exist yet.
 

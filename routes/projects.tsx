@@ -18,7 +18,7 @@ export default function Page() {
       <Nav />
       <PageHeader
         title="Our projects"
-        intro="Building community energy initiatives across England and Wales."
+        intro="Capital deployed and run with communities across England and Wales."
         image="/hazelmead-people.jpg"
         position="center 35%"
       />

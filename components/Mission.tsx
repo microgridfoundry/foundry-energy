@@ -7,15 +7,18 @@ export default function Mission() {
             Our mission
           </p>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 text-balance">
-            We help communities to build and manage renewable energy projects
+            We help impact investors achieve lasting outcomes by putting their
+            capital to work in clean energy with the communities that have the
+            most to gain.
           </h2>
         </div>
         <div className="space-y-5 text-lg text-gray-700 leading-relaxed">
           <p>
-            The Foundry delivers community energy projects that generate
-            revenue, keep money local, cut carbon and make communities more
-            resilient. We handle the technical work of modelling, planning,
-            building and managing each project, so communities can enjoy clean,
+            We are focused on one thing: securing impact capital from a small
+            group of investors and managing its deployment with communities,
+            from first project to lasting outcomes. We handle the technical and
+            operational work of developing, building and running each project,
+            so investors see their goals met and communities enjoy clean,
             affordable local energy without having to become energy experts
             themselves.
           </p>
@@ -35,9 +38,9 @@ export default function Mission() {
             before they start, or never earn the money they could.
           </p>
           <p className="font-semibold text-gray-900">
-            The Foundry exists to remove these barriers: making community energy
-            projects quicker to plan, easier to finance, simpler to deliver and
-            more profitable.
+            The Foundry exists to remove these barriers: giving impact capital a
+            reliable route into community energy, and making projects easier to
+            finance, simpler to deliver and more profitable.
           </p>
         </div>
       </div>

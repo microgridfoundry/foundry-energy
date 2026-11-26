@@ -9,16 +9,16 @@ export default function Page() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
       <Head>
-        <title>What we do | The Foundry</title>
+        <title>How we work | The Foundry</title>
         <meta
           name="description"
-          content="Four ways the Foundry makes community energy work, starting with paying for outcomes."
+          content="How the Foundry secures impact capital and manages its deployment with communities, from first project to lasting outcomes."
         />
       </Head>
       <Nav />
       <PageHeader
-        title="What we do"
-        intro="Four ways we make community energy work, for the communities that own it and the funders who back it."
+        title="How we work"
+        intro="From impact capital to lasting outcomes, with the communities that have the most to gain."
         image="/wlce-droneshot.jpg"
         position="center"
       />

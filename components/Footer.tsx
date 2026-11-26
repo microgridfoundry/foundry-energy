@@ -6,8 +6,8 @@ export default function Footer() {
           <div className="md:col-span-2">
             <h3 className="text-2xl font-bold mb-4">The Foundry</h3>
             <p className="text-gray-300 mb-4 max-w-md">
-              A Community Interest Company supporting community energy in
-              England and Wales, powered by the Simtricity platform.
+              A Community Interest Company putting impact capital to work with
+              communities, powered by the Simtricity platform.
             </p>
             <p className="text-gray-400 text-sm">
               © 2026 MICROGRID FOUNDRY LIMITED (CIC), TRADING AS THE

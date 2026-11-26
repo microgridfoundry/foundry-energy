@@ -18,10 +18,10 @@ export default function Nav() {
               Our projects
             </a>
             <a
-              href="/what-we-do"
+              href="/how-we-work"
               className="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium"
             >
-              What we do
+              How we work
             </a>
             <a
               href="/impact"
