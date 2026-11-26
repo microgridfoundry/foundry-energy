@@ -1,12 +1,13 @@
 /**
- * The Foundry's business model, told in words (no prices — see CLAUDE.md).
- * Shared by /how-we-work and /impact so the wording stays identical.
+ * The Foundry's business model and the outcome it pays for, in one box.
+ * Told in words, never prices (see CLAUDE.md). Shared by /how-we-work and
+ * /impact so the wording stays identical; the caller sets the width.
  */
 export default function PayingForOutcomes() {
   return (
     <div
       id="paying-for-outcomes"
-      className="rounded-2xl bg-blue-600 text-white shadow-lg p-8 sm:p-10 max-w-5xl mx-auto"
+      className="rounded-2xl bg-blue-600 text-white shadow-lg p-8 sm:p-10"
     >
       <p className="text-sm font-semibold uppercase tracking-wider text-blue-200 mb-2">
         Our business model
@@ -25,6 +26,17 @@ export default function PayingForOutcomes() {
         That funding keeps our costs down, so the communities we serve pay less
         and keep more of what their energy earns.
       </p>
+
+      <div className="mt-8 pt-6 border-t border-white/25">
+        <h4 className="text-xl font-bold mb-2">
+          The outcome: clean energy where it matters most
+        </h4>
+        <p className="text-blue-50">
+          Megawatt hours of clean, locally generated energy delivered to
+          communities that have the most to gain, often left out of the energy
+          transition.
+        </p>
+      </div>
     </div>
   );
 }

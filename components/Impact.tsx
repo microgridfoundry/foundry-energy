@@ -1,11 +1,5 @@
 const measures = [
   {
-    title: "Clean energy where it matters most",
-    body:
-      "Megawatt hours of clean, locally generated energy delivered to communities that have the most to gain, often left out of the energy transition. This is the outcome impact investors pay for.",
-    lead: true,
-  },
-  {
     title: "Household savings",
     body: "Lower energy bills for the people who live in our communities.",
   },
@@ -46,24 +40,13 @@ export default function Impact(
             </p>
           </div>
         )}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
           {measures.map((m) => (
-            <div
-              key={m.title}
-              className={m.lead
-                ? "p-6 rounded-xl bg-green-600 text-white shadow-lg sm:col-span-2 lg:col-span-3"
-                : "p-6 rounded-xl bg-white shadow"}
-            >
-              <h3
-                className={m.lead
-                  ? "text-xl font-bold mb-2"
-                  : "text-lg font-semibold text-gray-900 mb-2"}
-              >
+            <div key={m.title} className="p-6 rounded-xl bg-white shadow">
+              <h3 className="text-lg font-semibold text-gray-900 mb-2">
                 {m.title}
               </h3>
-              <p className={m.lead ? "text-green-50" : "text-gray-600"}>
-                {m.body}
-              </p>
+              <p className="text-gray-600">{m.body}</p>
             </div>
           ))}
         </div>

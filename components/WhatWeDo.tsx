@@ -63,7 +63,7 @@ export default function WhatWeDo(
           ))}
         </ol>
 
-        <div className="mb-16">
+        <div className="mb-16 max-w-5xl mx-auto">
           <PayingForOutcomes />
         </div>
 

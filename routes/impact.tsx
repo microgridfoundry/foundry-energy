@@ -23,8 +23,10 @@ export default function Page() {
         image="/hazelmead-ev-chargers.jpg"
         position="center 60%"
       />
-      <div className="pt-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
-        <PayingForOutcomes />
+      <div className="pt-16 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <PayingForOutcomes />
+        </div>
       </div>
       <Impact showHeading={false} />
       <CtaBand />
