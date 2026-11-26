@@ -12,9 +12,9 @@ export default function Hero() {
           Impact capital, working for local communities
         </h1>
         <p className="mt-5 text-xl text-gray-100 max-w-2xl text-balance">
-          The Foundry is a Community Interest Company. We secure impact capital
-          and manage its deployment in clean energy with communities that have
-          the most to gain, so the outcomes last.
+          The Foundry is a not-for-profit Community Interest Company, focused on
+          securing impact capital and managing its deployment in clean energy
+          with communities that have the most to gain, so the outcomes last.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row gap-4">
           <a

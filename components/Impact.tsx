@@ -2,7 +2,7 @@ const measures = [
   {
     title: "Clean energy where it matters most",
     body:
-      "Clean, locally generated energy for communities that have the most to gain, often left out of the energy transition.",
+      "Megawatt hours of clean, locally generated energy delivered to communities that have the most to gain, often left out of the energy transition. This is the outcome impact investors pay for.",
     lead: true,
   },
   {

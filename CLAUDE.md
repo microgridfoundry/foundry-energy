@@ -180,7 +180,9 @@ copy:
 - **No prices, and no numbers about future plans** (targets, scale, MWh,
   turnover). Those go to funders in private PDFs; the site makes the qualitative
   case. Facts about projects we already run (homes, kW, kWh, EV points,
-  investment) stay.
+  investment) stay. The pay-for-outcomes model (investors pay per megawatt hour
+  of clean energy delivered) is described in words on /how-we-work and /impact —
+  the unit, never a price.
 - **CIC**: the site says the Foundry _is_ a Community Interest Company. Until
   Companies House registers the conversion, this wording is **prev only** — do
   not deploy it to prod before then.

@@ -22,10 +22,10 @@ export const offers = [
   },
   {
     title: "Report lasting outcomes",
-    short: "Measurable, attributable outcomes for the life of the investment.",
+    short: "Clean energy delivered, measured in megawatt hours.",
     lead: false,
     body:
-      "We report measurable, attributable outcomes to investors and communities for the life of each investment.",
+      "We measure the clean energy delivered to each community in megawatt hours, and report it with the other outcomes to investors and communities for the life of each investment.",
   },
 ];
 
@@ -60,6 +60,22 @@ export default function WhatWeDo(
             </li>
           ))}
         </ol>
+
+        {/* Paying for outcomes */}
+        <div className="rounded-2xl bg-blue-600 text-white shadow-lg p-8 sm:p-10 max-w-5xl mx-auto mb-16">
+          <h3 className="text-2xl sm:text-3xl font-bold mb-4">
+            Paying for outcomes
+          </h3>
+          <p className="text-lg text-blue-50 mb-3">
+            Impact investors pay for results, not overheads: for each megawatt
+            hour of clean energy delivered to communities that have the most to
+            gain. Every megawatt hour is measured, attributable and reported.
+          </p>
+          <p className="text-lg text-blue-50">
+            Because investors pay for the outcome, the communities themselves
+            pay less for our support, and keep more of what their energy earns.
+          </p>
+        </div>
 
         {/* Who we work with */}
         <div className="bg-white rounded-2xl shadow p-8 max-w-4xl mx-auto">
