@@ -174,6 +174,9 @@ copy:
 - **Who**: impact investors are who we serve; communities (community energy
   companies in **England and Wales**) own the projects and keep the benefit;
   local authorities and housing associations are partners alongside them.
+- **Where the money goes**: investors' capital goes directly into the projects
+  and the outcomes they deliver. Never frame it as lowering the Foundry's own
+  costs or overheads.
 - **Words for beneficiaries**: "communities that have the most to gain", or
   "often left out of the energy transition". Not "low income", "left behind" or
   "vulnerable".

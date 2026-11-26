@@ -25,8 +25,8 @@ export default function PayingForOutcomes(
             deliver it, measure it and report it.
           </p>
           <p>
-            That funding keeps our costs down, so communities pay less and keep
-            more of what their energy earns.
+            Their capital goes directly into the projects and the outcomes they
+            deliver, and communities keep more of what their energy earns.
           </p>
         </div>
       </div>
