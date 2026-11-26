@@ -4,6 +4,7 @@ import Footer from "../components/Footer.tsx";
 import PageHeader from "../components/PageHeader.tsx";
 import CtaBand from "../components/CtaBand.tsx";
 import Impact from "../components/Impact.tsx";
+import PayingForOutcomes from "../components/PayingForOutcomes.tsx";
 
 export default function Page() {
   return (
@@ -22,6 +23,9 @@ export default function Page() {
         image="/hazelmead-ev-chargers.jpg"
         position="center 60%"
       />
+      <div className="pt-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <PayingForOutcomes />
+      </div>
       <Impact showHeading={false} />
       <CtaBand />
       <Footer />

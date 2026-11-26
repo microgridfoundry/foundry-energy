@@ -46,14 +46,17 @@ export default function OfferTiles() {
           ))}
         </div>
         <p className="mt-10 text-gray-700">
-          Every investment is measured on what it does for people: clean energy
-          for communities that have the most to gain, household savings and
-          value kept in the community.{" "}
+          <span className="font-semibold text-gray-900">
+            Paying for outcomes:
+          </span>{" "}
+          impact investors pay for each megawatt hour of clean energy delivered
+          to communities that have the most to gain, so communities pay less and
+          keep more.{" "}
           <a
-            href="/impact"
+            href="/how-we-work#paying-for-outcomes"
             className="text-blue-600 font-semibold hover:text-blue-700 whitespace-nowrap"
           >
-            Our impact →
+            Our business model →
           </a>
         </p>
       </div>
