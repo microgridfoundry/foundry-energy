@@ -1,7 +1,7 @@
 const people = [
   {
     name: "Damon Rand",
-    role: "Director",
+    role: "Platform and Operations",
     line:
       "Leads the Foundry's operations and technology, and founded the Simtricity platform the communities run on.",
   },
