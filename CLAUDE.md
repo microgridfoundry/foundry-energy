@@ -127,7 +127,8 @@ routes/           # File-system based routing
   debug.tsx       # Debug/diagnostics page
   _404.tsx        # Not-found page (returns HTTP 404)
   robots.txt.ts   # /robots.txt — Disallow all on prev, Allow on prod
-components/       # Server-side rendered components (Nav, Hero, Communities, etc.)
+components/       # Server-side rendered components (Nav, Hero, Mission, WhatWeDo,
+                  # Communities = "Our projects", Impact, Team, Contact, Footer)
 islands/          # Interactive client-side components (ContactForm)
 lib/versions.ts   # Reads deno.json imports for the debug page
 lib/env.ts        # appEnv(): prod / prev / local from APP_ENV
@@ -156,9 +157,25 @@ copy:
   in the footer company line ("…trading as The Foundry").
 - What we help build: **smart local energy systems**. Water Lilies and Hazelmead
   may still be described in their own terms (smart grid, local grid).
-- Ownership: say **locally owned** alongside **community-owned**, and name local
-  authorities and housing associations as well as communities.
-- Keep "South-West" unbroken (`<span className="whitespace-nowrap">`).
+- **Who we serve** (Damon, 2026-11-26): the direct customer is the local
+  community energy company (community benefit societies, co-ops, CICs) in
+  **England and Wales**. Local authorities and housing associations appear only
+  as partners working alongside a community energy group.
+- **What we do**: the four offers, **paying for outcomes first** (impact funders
+  pay for clean energy reaching low-income homes, so communities pay less and
+  keep more), then running energy communities, battery optimisation, and project
+  development, advice and training.
+- **No prices, and no numbers about future plans** (targets, scale, MWh,
+  turnover). Those go to funders in private PDFs; the site makes the qualitative
+  case. Facts about projects we already run (homes, kW, kWh, EV points,
+  investment) stay.
+- **CIC**: the site says the Foundry _is_ a Community Interest Company. Until
+  Companies House registers the conversion, this wording is **prev only** — do
+  not deploy it to prod before then.
+- Mission and context text come from Anna's 19 Nov 2026 document
+  (`~/operators/mgf/_business_model/sources/`).
+- Keep place names unbroken where they could wrap
+  (`<span className="whitespace-nowrap">England and Wales</span>`).
 
 ## Links
 

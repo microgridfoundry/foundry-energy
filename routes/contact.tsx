@@ -19,8 +19,9 @@ export default function ContactPage(_props: PageProps) {
                 We'd love to hear from you
               </h1>
               <p className="text-xl text-gray-600">
-                If you are interested in finding out more we'd love to speak to
-                you.
+                Get in touch to discuss your project. Whether you run a
+                community energy company, are starting one, or fund clean energy
+                for communities, we'd love to hear from you.
               </p>
             </div>
           </div>

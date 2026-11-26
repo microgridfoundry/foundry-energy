@@ -12,28 +12,28 @@ export default function Nav() {
           </div>
           <div className="hidden md:flex items-center space-x-8">
             <a
-              href="/#communities"
+              href="/#projects"
               className="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium"
             >
-              Our Communities
+              Our projects
             </a>
             <a
               href="/#what-we-do"
               className="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium"
             >
-              What We Do
+              What we do
             </a>
             <a
-              href="/contact"
+              href="/#who-we-are"
               className="text-gray-700 hover:text-blue-600 px-3 py-2 text-sm font-medium"
             >
-              Contact
+              Who we are
             </a>
             <a
-              href="/contact"
+              href="/#contact"
               className="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-700 transition duration-200"
             >
-              Get Started
+              Get in touch
             </a>
           </div>
         </div>

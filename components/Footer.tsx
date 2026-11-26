@@ -6,11 +6,12 @@ export default function Footer() {
           <div className="md:col-span-2">
             <h3 className="text-2xl font-bold mb-4">The Foundry</h3>
             <p className="text-gray-300 mb-4 max-w-md">
-              Independent operator of UK energy communities, powered by
-              Simtricity Energy Communities platform.
+              A Community Interest Company supporting community energy in
+              England and Wales, powered by the Simtricity platform.
             </p>
             <p className="text-gray-400 text-sm">
-              © 2026 MICROGRID FOUNDRY LIMITED, TRADING AS THE FOUNDRY<br />
+              © 2026 MICROGRID FOUNDRY LIMITED (CIC), TRADING AS THE
+              FOUNDRY<br />
               Company number 11780032
             </p>
           </div>
@@ -20,26 +21,26 @@ export default function Footer() {
             <ul className="space-y-2">
               <li>
                 <a
-                  href="/#what-we-do"
+                  href="/#who-we-are"
                   className="text-gray-300 hover:text-white transition duration-200"
                 >
-                  About
+                  Who we are
                 </a>
               </li>
               <li>
                 <a
-                  href="/#communities"
+                  href="/#projects"
                   className="text-gray-300 hover:text-white transition duration-200"
                 >
-                  Communities
+                  Our projects
                 </a>
               </li>
               <li>
                 <a
-                  href="/contact"
+                  href="/#contact"
                   className="text-gray-300 hover:text-white transition duration-200"
                 >
-                  Contact
+                  Get in touch
                 </a>
               </li>
             </ul>
