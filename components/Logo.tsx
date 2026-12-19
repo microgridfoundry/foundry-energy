@@ -1,4 +1,4 @@
-/** The Foundry mark (bolt) and wordmark, for dark backgrounds. */
+/** Foundry bolt mark and wordmark, for dark backgrounds. */
 export default function Logo({ small = false }: { small?: boolean }) {
   return (
     <a
@@ -15,7 +15,7 @@ export default function Logo({ small = false }: { small?: boolean }) {
         <rect width="76" height="76" rx="16" fill="#f5b83d" />
         <path d="M42 12 L24 42 H37 L32 66 L52 34 H39 Z" fill="#0f1e3d" />
       </svg>
-      The Foundry
+      Foundry
     </a>
   );
 }

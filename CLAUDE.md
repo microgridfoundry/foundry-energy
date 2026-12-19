@@ -1,14 +1,14 @@
-# _foundry.energy: the Foundry website (foundry.energy, Fresh 2 on Fly)
+# _foundry.energy: Foundry's website at foundry.energy (Fresh 2 on Fly)
 
 This file provides guidance to Claude Code (claude.ai/code) when working with
 code in this repository.
 
 ## Project Overview
 
-The Foundry website (formerly Microgrid Foundry) - a Fresh 2.x (Deno) website
-for a national operator of community-owned energy systems in the UK. The site
-showcases energy communities (Water Lilies in Bristol, Hazelmead in Bridport)
-and handles contact form submissions.
+The Foundry website (brand "Foundry"; formerly Microgrid Foundry) - a Fresh 2.x
+(Deno) website for a national operator of community-owned energy systems in the
+UK. The site showcases energy communities (Water Lilies in Bristol, Hazelmead in
+Bridport) and handles contact form submissions.
 
 ## Build and Development Commands
 
@@ -164,29 +164,48 @@ files.
 
 ## Brand and copy
 
-The operator trades as **The Foundry** (domain foundry.energy). Rules for site
-copy:
+The brand is **Foundry** (not "The Foundry"; domain foundry.energy). Decisions
+of 2026-12-19 are in `~/operators/mgf/_business_model/SESSION.md`. Rules for
+site copy:
 
-- Never say "microgrid". The legal name "Microgrid Foundry Limited" appears only
-  in the footer company line ("…trading as The Foundry").
+- **Who Foundry is:** "Foundry is a not-for-profit Community Interest Company:
+  the smart local energy operator for communities." The descriptor is **smart
+  local energy operator for communities**.
+- **What Foundry does:** works with communities across **the whole life** of
+  their smart local energy systems, including helping them **secure impact
+  capital** for their projects, and operates those systems for the long term.
+  Say "the whole life" as one idea; **never enumerate** it as a list of roles or
+  steps. Smart local energy systems need an operator (Foundry) and a software
+  platform (Simtricity).
+- Foundry **does not sell energy**: it helps the communities that do. Grids may
+  be public or private (Bristol Power Co-op is a core case); private wires are
+  not core.
+- **Legal line (footer):** "Foundry for Communities CIC, trading as Foundry.
+  Company number 11780032." The conversion is filed on 21 Dec 2026; until Damon
+  says to cut live, this naming is **prev only**. Prod keeps the older site.
+- **Names to avoid:** "The Foundry", "Foundry Energy", anything with "Local
+  Energy" (too close to Energy Local).
+- Never say "microgrid". The old legal name "Microgrid Foundry Limited" no
+  longer appears on the site.
 - What we help build: **smart local energy systems**. Water Lilies and Hazelmead
   may still be described in their own terms (smart grid, local grid).
-- **Mission** (Damon, 2026-11-26): "We help impact investors achieve lasting
-  outcomes by putting their capital to work in clean energy with the communities
-  that have the most to gain." Homepage headline: "Impact capital, working for
-  local communities".
-- **Model**: the Foundry is focused on one thing — securing impact capital from
-  a small group of investors and managing its deployment with communities. Say
-  it positively; never list what we don't do. **How we work** is one story in
-  four steps: partner with impact investors; develop projects with communities;
-  run them for the long term (operation, battery optimisation); report lasting
-  outcomes.
-- **Who**: impact investors are who we serve; communities (community energy
-  companies in **England and Wales**) own the projects and keep the benefit;
-  local authorities and housing associations are partners alongside them.
+- **Pending Anna's pass:** the Model and Who rules below date from 26 Nov
+  (investor-first) and still govern /about's Mission section, How we work, the
+  yellow band, the Impact and Projects intros and the closing band. They will be
+  re-angled to helping communities, including securing capital.
+- **Model** (26 Nov): Foundry is focused on one thing — securing impact capital
+  from a small group of investors and managing its deployment with communities.
+  Say it positively; never list what we don't do. **How we work** is one story
+  in four steps: partner with impact investors; develop projects with
+  communities; run them for the long term (operation, battery optimisation);
+  report lasting outcomes.
+- **Who** (26 Nov): impact investors are who we serve; communities (community
+  energy companies in **England and Wales**) own the projects and keep the
+  benefit; local authorities and housing associations are partners alongside
+  them.
 - **Where the money goes**: investors' capital goes directly into the projects
-  and the outcomes they deliver. Never frame it as lowering the Foundry's own
-  costs or overheads.
+  and the outcomes they deliver. Never frame it as lowering Foundry's own costs
+  or overheads.
 - **Words for beneficiaries**: "communities that have the most to gain", or
   "often left out of the energy transition". Not "low income", "left behind" or
   "vulnerable".
@@ -196,9 +215,6 @@ copy:
   investment) stay. The pay-for-outcomes model (investors pay per megawatt hour
   of clean energy delivered) is described in words on /how-we-work and /impact —
   the unit, never a price.
-- **CIC**: the site says the Foundry _is_ a Community Interest Company. Until
-  Companies House registers the conversion, this wording is **prev only** — do
-  not deploy it to prod before then.
 - The context paragraphs on /about come from Anna's 19 Nov 2026 document
   (`~/operators/mgf/_business_model/sources/`).
 - Keep place names unbroken where they could wrap

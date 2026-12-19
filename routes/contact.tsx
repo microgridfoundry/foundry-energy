@@ -8,7 +8,7 @@ export default function ContactPage() {
   return (
     <div className="relative min-h-screen flex flex-col bg-white">
       <Head>
-        <title>Get in touch | The Foundry</title>
+        <title>Get in touch | Foundry</title>
       </Head>
       <Nav />
       <PageHeader
@@ -42,7 +42,7 @@ export default function ContactPage() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="The Foundry location"
+                title="Foundry location"
                 className="w-full h-full"
               >
               </iframe>

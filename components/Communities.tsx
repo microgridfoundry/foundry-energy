@@ -25,7 +25,7 @@ const projects: Project[] = [
       { value: "10", label: "EV charging posts" },
     ],
     did:
-      "The Foundry developed the project, runs the community energy company and optimises the battery.",
+      "Foundry developed the project, runs the community energy company and optimises the battery.",
     website: "https://www.hazelmead.energy/",
     site: "hazelmead.energy",
   },
@@ -42,8 +42,7 @@ const projects: Project[] = [
       { value: "444 kWh", label: "battery storage" },
       { value: "7", label: "EV charge points" },
     ],
-    did:
-      "The Foundry developed the project and runs the community energy company.",
+    did: "Foundry developed the project and runs the community energy company.",
     website: "https://www.waterlilies.energy/",
     site: "waterlilies.energy",
   },

@@ -10,16 +10,16 @@ export default function Page() {
   return (
     <div className="relative min-h-screen flex flex-col bg-white">
       <Head>
-        <title>About us | The Foundry</title>
+        <title>About us | Foundry</title>
         <meta
           name="description"
-          content="The Foundry is a not-for-profit Community Interest Company. We secure impact capital and manage its deployment in clean energy with communities that have the most to gain, so the outcomes last."
+          content="Foundry is a not-for-profit Community Interest Company: the smart local energy operator for communities, helping them secure impact capital and run their smart local energy systems."
         />
       </Head>
       <Nav />
       <PageHeader
-        title="About the Foundry"
-        intro="A not-for-profit Community Interest Company putting impact capital to work with communities."
+        title="About Foundry"
+        intro="A not-for-profit Community Interest Company: the smart local energy operator for communities."
         image="/hazelmead-people.jpg"
         alt="The Hazelmead project team on site in hard hats and hi-vis"
         position="center 30%"
