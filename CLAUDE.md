@@ -1,4 +1,4 @@
-# CLAUDE.md
+# _foundry.energy: the Foundry website (foundry.energy, Fresh 2 on Fly)
 
 This file provides guidance to Claude Code (claude.ai/code) when working with
 code in this repository.
