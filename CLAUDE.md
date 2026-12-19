@@ -36,9 +36,19 @@ The site runs on **Fly.io** only, as two apps in org `microgridfoundry` (region
 | Deploy  | `fly deploy --remote-only` (from `main`)            | `fly deploy -c fly.prev.toml --remote-only` (any branch) |
 | Doppler | `foundry-energy-mgf` → `prod`, synced automatically | `foundry-energy-mgf` → `prev`, synced automatically      |
 
-Workflow: branch → local (`PORT=8770 deno task dev`) → deploy the branch to prev
-and review at prev.foundry.energy → PR → merge → deploy `main` to prod. Prev is
-shared: the last deploy wins.
+**`main` is what is live on foundry.energy.** Changes reach it through a release
+branch (Damon, 2026-12-19):
+
+1. Feature branch → local (`PORT=8770 deno task dev`).
+2. PR the feature branch into the current release branch (now
+   `release/foundry`). Several feature branches can go into one release.
+3. Deploy the release branch to prev and review at prev.foundry.energy.
+4. To go live (Damon's word only): PR the release branch into `main`, merge,
+   then deploy `main` to prod.
+
+Never deploy anything but `main` to prod. If something lands on `main` while a
+release is open, merge `main` into the release branch. Prev is shared: the last
+deploy wins.
 
 `APP_ENV` (read by `lib/env.ts`) drives the differences: on prev every response
 carries `X-Robots-Tag: noindex, nofollow`, `/robots.txt` disallows everything,
@@ -210,8 +220,9 @@ Fonts are served from `static/fonts/`.
   big numerals under a thick coloured rule (`Steps`).
 - Colour is used as solid blocks, not gradients or soft cards. Photos lead.
 - Photo masters and their sources: `_assets_src/README.md`.
-- `static/mock/` holds the three design mocks (A, B, C) that led here; C was
-  chosen 2026-11-26. Delete before a PR.
+- The design came from three mocks (A, B, C); C was chosen 2026-11-26. The mocks
+  were removed before the release PR (they are in this branch's history, commit
+  055e12f).
 
 ## Links
 
