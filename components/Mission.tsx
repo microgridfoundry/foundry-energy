@@ -35,6 +35,7 @@ export default function Mission() {
             Foundry is a not-for-profit Community Interest Company: the smart
             local energy operator for communities. Smart local energy systems
             need an operator and a software platform; we are the operator, and
+            {" "}
             <SimtricityLink /> is the platform.
           </p>
         </div>
