@@ -13,7 +13,7 @@ export default function ContactPage() {
       <Nav />
       <PageHeader
         title="Get in touch"
-        intro="Talk to us about the outcomes you want your capital to achieve. Community energy groups are welcome to get in touch too."
+        intro="Whether you run a community energy organisation, are starting one, or want to fund outcomes in communities, we'd like to hear from you."
         image="/hazelmead-people.jpg"
         alt="The Hazelmead project team on site in hard hats and hi-vis"
         position="center 30%"

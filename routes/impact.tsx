@@ -4,7 +4,7 @@ import Footer from "../components/Footer.tsx";
 import PageHeader from "../components/PageHeader.tsx";
 import CtaBand from "../components/CtaBand.tsx";
 import Impact from "../components/Impact.tsx";
-import PayingForOutcomes from "../components/PayingForOutcomes.tsx";
+import ImpactRoute from "../components/ImpactRoute.tsx";
 
 export default function Page() {
   return (
@@ -13,20 +13,19 @@ export default function Page() {
         <title>Our impact | Foundry</title>
         <meta
           name="description"
-          content="What Foundry measures and reports for every community it serves."
+          content="What Foundry reports, for communities and for impact investors."
         />
       </Head>
       <Nav />
       <PageHeader
         title="Our impact"
-        intro="Measurable, attributable outcomes, reported to investors and communities for the life of each investment."
+        intro="What communities gain, and what we report to the investors who fund them."
         image="/hazelmead-ev-chargers.jpg"
         alt="A car-club electric car charging at Hazelmead's community EV chargers"
         position="25% 55%"
-        slantRoom
       />
-      <PayingForOutcomes slant outcome />
       <Impact />
+      <ImpactRoute />
       <CtaBand />
       <Footer />
     </div>

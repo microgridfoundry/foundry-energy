@@ -110,10 +110,10 @@ export default function Communities(
       {showHeading && (
         <div className="wrap pt-24 pb-12">
           <h2 className="text-ink font-bold tracking-tight leading-[1.05] text-[clamp(34px,4.4vw,60px)] max-w-[12em]">
-            Building community energy infrastructure
+            Smart local energy, owned by communities
           </h2>
           <p className="mt-3.5 text-lg sm:text-[19px]">
-            Capital deployed and run with communities across{" "}
+            Systems we help communities build and run across{" "}
             <span className="whitespace-nowrap">England and Wales</span>.
           </p>
         </div>

@@ -2,7 +2,7 @@ import { Head } from "fresh/runtime";
 import Nav from "../components/Nav.tsx";
 import Footer from "../components/Footer.tsx";
 import Hero from "../components/Hero.tsx";
-import PayingForOutcomes from "../components/PayingForOutcomes.tsx";
+import CapitalAndTrust from "../components/CapitalAndTrust.tsx";
 import Communities from "../components/Communities.tsx";
 import OfferTiles from "../components/OfferTiles.tsx";
 import CtaBand from "../components/CtaBand.tsx";
@@ -22,7 +22,7 @@ export default function Home() {
       </Head>
       <Nav />
       <Hero />
-      <PayingForOutcomes slant />
+      <CapitalAndTrust slant />
       <Communities />
       <PhotoBand />
       <OfferTiles />
