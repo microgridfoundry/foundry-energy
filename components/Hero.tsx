@@ -10,12 +10,13 @@ export default function Hero() {
       <div className="cut-strike absolute inset-0 bg-sun" />
       <div className="wrap relative z-10 w-full mt-auto pt-36 slant-room">
         <h1 className="text-white font-bold leading-[0.98] tracking-tight text-[clamp(42px,5.6vw,80px)] max-w-[7.2em]">
-          Impact capital, working for local communities
+          Smart local energy, run for communities
         </h1>
         <p className="mt-6 text-lg sm:text-[19px] text-mist max-w-[25em]">
-          A not-for-profit Community Interest Company, focused on securing
-          impact capital and putting it to work in clean energy with communities
-          that have the most to gain.
+          Foundry is a not-for-profit Community Interest Company. We help
+          communities across the whole life of their smart local energy systems,
+          from securing the impact capital to operating the system for the long
+          term.
         </p>
         <div className="mt-8 flex flex-wrap gap-3.5">
           <a href="/contact" className="btn btn-sun">Work with us</a>

@@ -9,10 +9,10 @@ export default function Page() {
   return (
     <div className="relative min-h-screen flex flex-col bg-white">
       <Head>
-        <title>Our projects | The Foundry</title>
+        <title>Our projects | Foundry</title>
         <meta
           name="description"
-          content="Community energy projects the Foundry develops and runs in England and Wales."
+          content="Community energy projects Foundry develops and runs in England and Wales."
         />
       </Head>
       <Nav />

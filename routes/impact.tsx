@@ -10,10 +10,10 @@ export default function Page() {
   return (
     <div className="relative min-h-screen flex flex-col bg-white">
       <Head>
-        <title>Our impact | The Foundry</title>
+        <title>Our impact | Foundry</title>
         <meta
           name="description"
-          content="What the Foundry measures and reports for every community it serves."
+          content="What Foundry measures and reports for every community it serves."
         />
       </Head>
       <Nav />

@@ -1,4 +1,4 @@
-export const title = "Debug Page - The Foundry";
+export const title = "Debug Page - Foundry";
 
 import { getComponentVersions } from "../lib/versions.ts";
 import { appEnv } from "../lib/env.ts";
@@ -375,7 +375,7 @@ export default async function DebugPage() {
 
         {/* Footer */}
         <footer class="text-center text-sm text-gray-600 mt-12 pb-4">
-          <p>The Foundry Debug Page</p>
+          <p>Foundry Debug Page</p>
           <p class="text-xs text-gray-500 mt-1">
             Generated at {new Date().toISOString()}
           </p>

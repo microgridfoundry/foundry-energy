@@ -3,7 +3,7 @@ const people = [
     name: "Damon Rand",
     role: "Platform and Operations",
     line:
-      "Leads the Foundry's operations and technology, and founded the Simtricity platform the communities run on.",
+      "Leads Foundry's operations and technology, and founded the Simtricity platform the communities run on.",
   },
   {
     name: "Anna Hickman",
@@ -22,12 +22,14 @@ export default function Team() {
             Who we are
           </h2>
           <p className="mt-6 text-lg">
-            The Foundry is a not-for-profit Community Interest Company. Our
-            purpose is to put impact capital to work for communities, and what
-            we earn serves that purpose.
+            Foundry is a not-for-profit Community Interest Company. We work with
+            communities across the whole life of their smart local energy
+            systems, including helping them secure impact capital for their
+            projects, and we operate those systems for the long term.
           </p>
           <p className="mt-4 text-lg">
-            Our platform supplier is Simtricity, whose software runs the
+            Smart local energy systems need an operator and a software platform:
+            Foundry is the operator, Simtricity the platform, running the
             metering, billing and battery trading for the communities we serve.
           </p>
         </div>

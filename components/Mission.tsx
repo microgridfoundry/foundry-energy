@@ -33,7 +33,7 @@ export default function Mission() {
             before they start, or never earn the money they could.
           </p>
           <p className="font-semibold text-ink">
-            The Foundry exists to remove these barriers: giving impact capital a
+            Foundry exists to remove these barriers: giving impact capital a
             reliable route into community energy, and making projects easier to
             finance, simpler to deliver and more profitable.
           </p>

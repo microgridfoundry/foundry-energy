@@ -15,8 +15,8 @@ export default function Footer() {
         <div>
           <Logo small />
           <p className="mt-4 max-w-[38ch]">
-            A not-for-profit Community Interest Company putting impact capital
-            to work with communities.
+            A not-for-profit Community Interest Company: smart local energy
+            operator for communities.
           </p>
         </div>
         <ul className="space-y-2.5">
@@ -52,9 +52,8 @@ export default function Footer() {
       </div>
       <div className="wrap pb-10">
         <p className="border-t border-white/15 pt-6 text-[13px]">
-          © 2026 Microgrid Foundry Limited (CIC),{" "}
-          <span className="whitespace-nowrap">trading as the Foundry.</span>
-          {" "}
+          © 2026 Foundry for Communities CIC,{" "}
+          <span className="whitespace-nowrap">trading as Foundry.</span>{" "}
           Company number 11780032.
         </p>
       </div>
