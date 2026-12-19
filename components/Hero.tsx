@@ -1,36 +1,27 @@
 export default function Hero() {
   return (
-    <div className="bg-gradient-to-br from-blue-50 to-indigo-100 py-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
-            The Foundry
-          </h1>
-          <p className="text-xl sm:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto text-balance">
-            Helping communities build smart local energy systems across the{" "}
-            <span className="whitespace-nowrap">South-West</span>
-          </p>
-          <p className="text-lg text-gray-700 mb-10 max-w-2xl mx-auto">
-            We work with communities, local authorities and housing associations
-            who want to own and operate local renewable energy systems with
-            solar generation, battery storage, and smart distribution networks.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="#contact"
-              className="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition duration-200"
-            >
-              Get Started
-            </a>
-            <a
-              href="#communities"
-              className="border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-50 transition duration-200"
-            >
-              Our Communities
-            </a>
-          </div>
+    <section className="relative overflow-hidden bg-ink flex flex-col min-h-[min(92vh,860px)]">
+      <img
+        src="/wlce-droneshot.jpg"
+        alt="Water Lilies from the air: terraced homes with solar roofs"
+        className="cut-photo"
+      />
+      <div className="cut-panel absolute inset-0 bg-ink" />
+      <div className="cut-strike absolute inset-0 bg-sun" />
+      <div className="wrap relative z-10 w-full mt-auto pt-36 slant-room">
+        <h1 className="text-white font-bold leading-[0.98] tracking-tight text-[clamp(42px,5.6vw,80px)] max-w-[7.2em]">
+          Impact capital, working for local communities
+        </h1>
+        <p className="mt-6 text-lg sm:text-[19px] text-mist max-w-[25em]">
+          A not-for-profit Community Interest Company, focused on securing
+          impact capital and putting it to work in clean energy with communities
+          that have the most to gain.
+        </p>
+        <div className="mt-8 flex flex-wrap gap-3.5">
+          <a href="/contact" className="btn btn-sun">Work with us</a>
+          <a href="/projects" className="btn btn-line">See our projects</a>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

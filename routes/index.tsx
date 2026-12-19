@@ -1,23 +1,32 @@
-export const title =
-  "The Foundry - Helping Communities Build Smart Local Energy Systems";
-export const description =
-  "Clean, affordable energy systems owned locally by communities, local authorities and housing associations. Operating smart local energy systems across the South-West of the UK.";
-
+import { Head } from "fresh/runtime";
 import Nav from "../components/Nav.tsx";
 import Footer from "../components/Footer.tsx";
 import Hero from "../components/Hero.tsx";
-import WhatWeDo from "../components/WhatWeDo.tsx";
+import PayingForOutcomes from "../components/PayingForOutcomes.tsx";
 import Communities from "../components/Communities.tsx";
-import Contact from "../components/Contact.tsx";
+import OfferTiles from "../components/OfferTiles.tsx";
+import CtaBand from "../components/CtaBand.tsx";
+import PhotoBand from "../components/PhotoBand.tsx";
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col bg-white">
+    <div className="relative min-h-screen flex flex-col bg-white">
+      <Head>
+        <title>
+          The Foundry | Impact capital, working for local communities
+        </title>
+        <meta
+          name="description"
+          content="The Foundry is a not-for-profit Community Interest Company. We secure impact capital and manage its deployment in clean energy with communities that have the most to gain, so the outcomes last."
+        />
+      </Head>
       <Nav />
       <Hero />
+      <PayingForOutcomes slant />
       <Communities />
-      <WhatWeDo />
-      <Contact />
+      <PhotoBand />
+      <OfferTiles />
+      <CtaBand />
       <Footer />
     </div>
   );

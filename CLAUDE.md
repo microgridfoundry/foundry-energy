@@ -36,9 +36,19 @@ The site runs on **Fly.io** only, as two apps in org `microgridfoundry` (region
 | Deploy  | `fly deploy --remote-only` (from `main`)            | `fly deploy -c fly.prev.toml --remote-only` (any branch) |
 | Doppler | `foundry-energy-mgf` → `prod`, synced automatically | `foundry-energy-mgf` → `prev`, synced automatically      |
 
-Workflow: branch → local (`PORT=8770 deno task dev`) → deploy the branch to prev
-and review at prev.foundry.energy → PR → merge → deploy `main` to prod. Prev is
-shared: the last deploy wins.
+**`main` is what is live on foundry.energy.** Changes reach it through a release
+branch (Damon, 2026-12-19):
+
+1. Feature branch → local (`PORT=8770 deno task dev`).
+2. PR the feature branch into the current release branch (now
+   `release/foundry`). Several feature branches can go into one release.
+3. Deploy the release branch to prev and review at prev.foundry.energy.
+4. To go live (Damon's word only): PR the release branch into `main`, merge,
+   then deploy `main` to prod.
+
+Never deploy anything but `main` to prod. If something lands on `main` while a
+release is open, merge `main` into the release branch. Prev is shared: the last
+deploy wins.
 
 `APP_ENV` (read by `lib/env.ts`) drives the differences: on prev every response
 carries `X-Robots-Tag: noindex, nofollow`, `/robots.txt` disallows everything,
@@ -122,12 +132,17 @@ To set a page's status code, return `page(undefined, { status })` from a handler
 ```
 routes/           # File-system based routing
   api/contact.ts  # Contact form API endpoint (Resend email)
-  index.tsx       # Homepage (composes components)
+  index.tsx       # Homepage: photo hero, project cards, offer tiles, CTA band
+  projects.tsx    # Our projects
+  how-we-work.tsx # How we work (four steps) + who we work with
+  impact.tsx      # Our impact (qualitative)
+  about.tsx       # Mission + who we are
   contact.tsx     # Contact page
   debug.tsx       # Debug/diagnostics page
   _404.tsx        # Not-found page (returns HTTP 404)
   robots.txt.ts   # /robots.txt — Disallow all on prev, Allow on prod
-components/       # Server-side rendered components (Nav, Hero, Communities, etc.)
+components/       # Server-side rendered components (Nav, Hero, Mission, WhatWeDo,
+                  # Communities = "Our projects", Impact, Team, Contact, Footer)
 islands/          # Interactive client-side components (ContactForm)
 lib/versions.ts   # Reads deno.json imports for the debug page
 lib/env.ts        # appEnv(): prod / prev / local from APP_ENV
@@ -156,16 +171,65 @@ copy:
   in the footer company line ("…trading as The Foundry").
 - What we help build: **smart local energy systems**. Water Lilies and Hazelmead
   may still be described in their own terms (smart grid, local grid).
-- Ownership: say **locally owned** alongside **community-owned**, and name local
-  authorities and housing associations as well as communities.
-- Keep "South-West" unbroken (`<span className="whitespace-nowrap">`).
+- **Mission** (Damon, 2026-11-26): "We help impact investors achieve lasting
+  outcomes by putting their capital to work in clean energy with the communities
+  that have the most to gain." Homepage headline: "Impact capital, working for
+  local communities".
+- **Model**: the Foundry is focused on one thing — securing impact capital from
+  a small group of investors and managing its deployment with communities. Say
+  it positively; never list what we don't do. **How we work** is one story in
+  four steps: partner with impact investors; develop projects with communities;
+  run them for the long term (operation, battery optimisation); report lasting
+  outcomes.
+- **Who**: impact investors are who we serve; communities (community energy
+  companies in **England and Wales**) own the projects and keep the benefit;
+  local authorities and housing associations are partners alongside them.
+- **Where the money goes**: investors' capital goes directly into the projects
+  and the outcomes they deliver. Never frame it as lowering the Foundry's own
+  costs or overheads.
+- **Words for beneficiaries**: "communities that have the most to gain", or
+  "often left out of the energy transition". Not "low income", "left behind" or
+  "vulnerable".
+- **No prices, and no numbers about future plans** (targets, scale, MWh,
+  turnover). Those go to funders in private PDFs; the site makes the qualitative
+  case. Facts about projects we already run (homes, kW, kWh, EV points,
+  investment) stay. The pay-for-outcomes model (investors pay per megawatt hour
+  of clean energy delivered) is described in words on /how-we-work and /impact —
+  the unit, never a price.
+- **CIC**: the site says the Foundry _is_ a Community Interest Company. Until
+  Companies House registers the conversion, this wording is **prev only** — do
+  not deploy it to prod before then.
+- The context paragraphs on /about come from Anna's 19 Nov 2026 document
+  (`~/operators/mgf/_business_model/sources/`).
+- Keep place names unbroken where they could wrap
+  (`<span className="whitespace-nowrap">England and Wales</span>`).
+
+## Design
+
+Brand tokens come from `~/operators/mgf/_brand/foundry-slides/tokens` and live
+in `static/styles.css` (`@theme`): `ink` navy, `brand` blue, `sun` yellow,
+`paper`, `mist`; Titillium Web for headings (`font-display`), Inter for body.
+Fonts are served from `static/fonts/`.
+
+- Every page opens with a dark photo header (`Hero` or `PageHeader`): a navy
+  panel cut on the bolt's diagonal (`.cut-panel`) with a yellow sliver
+  (`.cut-strike`). `Nav` sits over it, so a new page needs one of these headers.
+- The business model is the solid yellow `PayingForOutcomes` band; `slant` cuts
+  its top edge and the section above needs `.slant-room`.
+- Projects are full-bleed photo/colour halves with large figures; sequences use
+  big numerals under a thick coloured rule (`Steps`).
+- Colour is used as solid blocks, not gradients or soft cards. Photos lead.
+- Photo masters and their sources: `_assets_src/README.md`.
+- The design came from three mocks (A, B, C); C was chosen 2026-11-26. The mocks
+  were removed before the release PR (they are in this branch's history, commit
+  055e12f).
 
 ## Links
 
 - Platform links ("Learn More", "Powered by") go to https://simtricity.ai —
   simtricity.io no longer resolves.
-- In-page links in shared components (Nav, Footer) must use `/#anchor`, not
-  `#anchor`, so they work from `/contact`.
+- Nav and footer link to pages (/projects, /how-we-work, /impact, /about,
+  /contact), not in-page anchors.
 - Open item: footer "Privacy Policy" and "Terms of Service" link to `#` — no
   pages exist yet.
 

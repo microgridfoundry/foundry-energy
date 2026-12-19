@@ -1,152 +1,127 @@
-export default function Communities() {
+type Project = {
+  name: string;
+  place: string;
+  image: string;
+  alt: string;
+  description: string;
+  facts: { value: string; label: string }[];
+  did: string;
+  website: string;
+  site: string;
+};
+
+const projects: Project[] = [
+  {
+    name: "Hazelmead",
+    place: "Bridport, Dorset",
+    image: "/hazelmead-aerial.jpg",
+    alt: "Hazelmead from the air: rows of homes with solar roofs among fields",
+    description:
+      "A community sharing solar, a battery and EV charging. Nearly £1 million invested in sustainable infrastructure.",
+    facts: [
+      { value: "54", label: "homes" },
+      { value: "210 kW", label: "solar" },
+      { value: "1,609 kWh", label: "battery storage" },
+      { value: "10", label: "EV charging posts" },
+    ],
+    did:
+      "The Foundry developed the project, runs the community energy company and optimises the battery.",
+    website: "https://www.hazelmead.energy/",
+    site: "hazelmead.energy",
+  },
+  {
+    name: "Water Lilies",
+    place: "Bristol",
+    image: "/wlce-droneshot.jpg",
+    alt: "Water Lilies homes with solar roofs, seen from above",
+    description:
+      "A sustainable development sharing its energy through a local smart grid owned by the community.",
+    facts: [
+      { value: "33", label: "homes" },
+      { value: "120 kW", label: "solar" },
+      { value: "444 kWh", label: "battery storage" },
+      { value: "7", label: "EV charge points" },
+    ],
+    did:
+      "The Foundry developed the project and runs the community energy company.",
+    website: "https://www.waterlilies.energy/",
+    site: "waterlilies.energy",
+  },
+];
+
+function ProjectPanel({ project, flip }: { project: Project; flip: boolean }) {
   return (
-    <div id="communities" className="py-16 bg-gray-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-            Operating Energy Communities
+    <article className="grid md:grid-cols-2 md:min-h-[560px]">
+      <div
+        className={`relative min-h-[260px] overflow-hidden ${
+          flip ? "md:order-2" : ""
+        }`}
+      >
+        <img
+          src={project.image}
+          alt={project.alt}
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+      </div>
+      <div
+        className={`flex flex-col justify-center py-14 md:py-18 ${
+          flip
+            ? "bg-brand text-brand-light half-pad-left pr-7 md:pr-18"
+            : "bg-ink text-mist half-pad-right pl-7 md:pl-18"
+        }`}
+      >
+        <h3 className="text-white font-bold text-[clamp(34px,3.8vw,52px)] leading-none">
+          {project.name}
+        </h3>
+        <p className="mt-2 font-semibold text-sun">{project.place}</p>
+        <p className="mt-4 max-w-[30em]">{project.description}</p>
+        <dl className="mt-8 grid grid-cols-2 justify-start gap-x-14 gap-y-6 w-fit">
+          {project.facts.map((f) => (
+            <div key={f.label}>
+              <dd className="font-display font-bold text-white leading-none text-[clamp(30px,3.4vw,48px)] whitespace-nowrap">
+                {f.value}
+              </dd>
+              <dt className="mt-1 text-sm">{f.label}</dt>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-8 pt-5 border-t border-white/25 text-[15px] font-medium text-white max-w-[30em]">
+          {project.did}
+        </p>
+        <p className="mt-4">
+          <a
+            href={project.website}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-sun underline underline-offset-4 hover:text-white"
+          >
+            {project.site}
+          </a>
+        </p>
+      </div>
+    </article>
+  );
+}
+
+export default function Communities(
+  { showHeading = true }: { showHeading?: boolean },
+) {
+  return (
+    <section id="projects" className="bg-white">
+      {showHeading && (
+        <div className="wrap pt-24 pb-12">
+          <h2 className="text-ink font-bold tracking-tight leading-[1.05] text-[clamp(34px,4.4vw,60px)] max-w-[12em]">
+            Building community energy infrastructure
           </h2>
-          <p className="text-xl text-gray-600">
-            Community-owned renewable energy systems in the UK
+          <p className="mt-3.5 text-lg sm:text-[19px]">
+            Capital deployed and run with communities across{" "}
+            <span className="whitespace-nowrap">England and Wales</span>.
           </p>
         </div>
-
-        <div className="grid md:grid-cols-2 gap-8">
-          {/* Water Lilies Card */}
-          <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-            <div className="aspect-w-2 aspect-h-1 bg-gray-200">
-              <img
-                src="/wlce-droneshot.png"
-                alt="Water Lilies Community - Aerial view of sustainable homes"
-                className="w-full h-64 object-cover"
-              />
-            </div>
-            <div className="p-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                Water Lilies Community
-              </h3>
-              <p className="text-gray-600 mb-6">
-                A 33-home sustainable development in Bristol transformed their
-                energy system with 120kW solar, 444kWh battery storage, and 7 EV
-                charge points. The community achieved energy independence
-                through innovative local grid infrastructure.
-              </p>
-              <div className="flex items-center justify-between">
-                <div className="flex items-center text-gray-500">
-                  <svg
-                    className="w-5 h-5 mr-2"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                    />
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                    />
-                  </svg>
-                  <span>Bristol, UK</span>
-                </div>
-                <a
-                  href="https://www.waterlilies.energy/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center px-4 py-2 bg-green-600 hover:bg-green-700 text-white font-medium rounded-lg transition-colors duration-200 shadow-sm hover:shadow-md"
-                >
-                  Visit Website
-                  <svg
-                    className="w-4 h-4 ml-2"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-                    />
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          {/* Hazelmead Card */}
-          <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-            <div className="aspect-w-2 aspect-h-1 bg-gray-200">
-              <img
-                src="/hazelmead-people.jpg"
-                alt="Hazelmead Development - Community housing with solar panels"
-                className="w-full h-64 object-cover"
-              />
-            </div>
-            <div className="p-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                Hazelmead Development
-              </h3>
-              <p className="text-gray-600 mb-6">
-                A 54-home community in Dorset achieved net-zero status through
-                210kW solar generation, 1,609kWh battery storage, and 10
-                community EV charging posts. Nearly £1 million invested in
-                sustainable infrastructure.
-              </p>
-              <div className="flex items-center justify-between">
-                <div className="flex items-center text-gray-500">
-                  <svg
-                    className="w-5 h-5 mr-2"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                    />
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                    />
-                  </svg>
-                  <span>Bridport, UK</span>
-                </div>
-                <a
-                  href="https://www.hazelmead.energy/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center px-4 py-2 bg-green-600 hover:bg-green-700 text-white font-medium rounded-lg transition-colors duration-200 shadow-sm hover:shadow-md"
-                >
-                  Visit Website
-                  <svg
-                    className="w-4 h-4 ml-2"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-                    />
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+      )}
+      {projects.map((p, i) => (
+        <ProjectPanel key={p.name} project={p} flip={i % 2 === 1} />
+      ))}
+    </section>
   );
 }
