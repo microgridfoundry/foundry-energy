@@ -11,13 +11,13 @@ export default function CtaBand() {
       <div className="cut-panel-cta absolute inset-0 bg-brand" />
       <div className="wrap relative z-10 py-24">
         <h2 className="text-white font-bold tracking-tight leading-[1.02] text-[clamp(34px,4.4vw,60px)] max-w-[9em]">
-          Put impact capital to work with communities
+          Bring smart local energy to your community
         </h2>
         <p className="mt-4 mb-8 text-lg text-brand-light max-w-[24em]">
-          Talk to us about the outcomes you want your capital to achieve.
-          Community energy groups are welcome too.
+          Whether you run a community energy organisation, are starting one, or
+          want to fund outcomes in communities, we'd like to hear from you.
         </p>
-        <a href="/contact" className="btn btn-sun">Work with us</a>
+        <a href="/contact" className="btn btn-sun">Get in touch</a>
       </div>
     </section>
   );

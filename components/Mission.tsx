@@ -1,22 +1,15 @@
+import SimtricityLink from "./SimtricityLink.tsx";
+
+/** /about: the mission, the insight and the context (see _business_model/VISION.md). */
 export default function Mission() {
   return (
     <section id="mission" className="bg-white py-24">
       <div className="wrap">
         <h2 className="text-ink font-bold tracking-tight leading-[1.04] text-[clamp(30px,3.8vw,52px)] max-w-[20em]">
-          We help impact investors achieve lasting outcomes by putting their
-          capital to work in clean energy with the communities that have the
-          most to gain.
+          Our mission is to help communities found, finance, build, own and
+          operate smart local energy systems.
         </h2>
         <div className="mt-14 grid md:grid-cols-2 gap-x-16 gap-y-6 text-lg leading-relaxed">
-          <p>
-            We are focused on one thing: securing impact capital from a small
-            group of investors and managing its deployment with communities,
-            from first project to lasting outcomes. We handle the technical and
-            operational work of developing, building and running each project,
-            so investors see their goals met and communities enjoy clean,
-            affordable local energy without having to become energy experts
-            themselves.
-          </p>
           <p>
             Community energy and smart local energy projects let people
             generate, store and share their own clean power. This keeps the
@@ -32,10 +25,18 @@ export default function Mission() {
             many community energy projects struggle to secure investment, stall
             before they start, or never earn the money they could.
           </p>
+          <p>
+            Impact investors have the capital; communities have the local trust.
+            Both are needed. Foundry brings them together and works with
+            communities across the whole life of their systems, so they don't
+            have to become energy experts themselves.
+          </p>
           <p className="font-semibold text-ink">
-            Foundry exists to remove these barriers: giving impact capital a
-            reliable route into community energy, and making projects easier to
-            finance, simpler to deliver and more profitable.
+            Foundry is a not-for-profit Community Interest Company: the smart
+            local energy operator for communities. Smart local energy systems
+            need an operator and a software platform; we are the operator, and
+            {" "}
+            <SimtricityLink /> is the platform.
           </p>
         </div>
       </div>

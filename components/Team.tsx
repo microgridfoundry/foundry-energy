@@ -1,9 +1,16 @@
+import SimtricityLink from "./SimtricityLink.tsx";
+
 const people = [
   {
     name: "Damon Rand",
     role: "Platform and Operations",
-    line:
-      "Leads Foundry's operations and technology, and founded the Simtricity platform the communities run on.",
+    line: (
+      <>
+        Leads Foundry's operations and technology, and founded the{" "}
+        <SimtricityLink>Simtricity platform</SimtricityLink>{" "}
+        the communities run on.
+      </>
+    ),
   },
   {
     name: "Anna Hickman",
@@ -29,8 +36,9 @@ export default function Team() {
           </p>
           <p className="mt-4 text-lg">
             Smart local energy systems need an operator and a software platform:
-            Foundry is the operator, Simtricity the platform, running the
-            metering, billing and battery trading for the communities we serve.
+            Foundry is the operator, <SimtricityLink />{" "}
+            the platform, running the metering, billing and battery trading for
+            the communities we serve.
           </p>
         </div>
         <div className="grid sm:grid-cols-2 gap-10 content-start">

@@ -1,66 +1,64 @@
-export const offers = [
+/** What Foundry does: the four streams of the business model, in words only. */
+export const streams = [
   {
-    title: "Partner with impact investors",
-    short: "Agree the outcomes their capital should achieve.",
+    title: "Operator services",
+    short: "Running a community's smart local energy system, day to day.",
     body:
-      "We work with a small group of impact investors whose goals go beyond financial return: lower carbon, lower energy bills, less poverty, regeneration. Together we agree the outcomes their capital should achieve.",
+      "We run a community's smart local energy system and energy company day to day: metering, billing, compliance and suppliers, in the community's name.",
   },
   {
-    title: "Develop projects with communities",
-    short: "Clean energy owned locally, where it matters most.",
+    title: "Flex aggregation",
+    short: "Community batteries traded for flexibility.",
     body:
-      "We find and develop projects with the communities that have the most to gain: renewables, batteries, electrification and smart local energy systems, owned locally through a community energy company.",
+      "We aggregate and trade communities' batteries for flexibility. Most of what they earn goes to the community.",
   },
   {
-    title: "Run them for the long term",
-    short: "Day-to-day operation and battery optimisation.",
+    title: "Capacity building",
+    short: "Helping community energy organisations grow their own teams.",
     body:
-      "We operate each community energy company day to day (metering, billing, compliance and suppliers) and optimise its batteries, so the value stays in the community.",
+      "We help community energy organisations build their own capacity, with training and ongoing support from first steps to a running programme.",
   },
   {
-    title: "Report lasting outcomes",
-    short: "Clean energy delivered, measured in megawatt hours.",
+    title: "Data and research",
+    short: "Studies for communities and partners.",
     body:
-      "We measure the clean energy delivered to each community in megawatt hours, and report it with the other outcomes to investors and communities for the life of each investment.",
+      "Studies and analysis for communities and partners planning smart local energy systems.",
   },
 ];
 
 const rules = ["border-ink", "border-brand", "border-brand", "border-sun"];
 
-/** The four steps. `detail` shows the full text (on /how-we-work). */
-export function Steps({ detail = false }: { detail?: boolean }) {
+/** The four streams as cards. `detail` shows the full text (on /how-we-work). */
+export function StreamCards({ detail = false }: { detail?: boolean }) {
   return (
-    <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-      {offers.map((offer, i) => (
-        <li key={offer.title} className={`border-t-[6px] pt-4 ${rules[i]}`}>
-          <span className="block font-display font-bold text-ink text-[84px] leading-[0.9]">
-            {i + 1}
-          </span>
-          <h3 className="mt-3.5 text-[23px] font-bold text-ink leading-tight">
-            {offer.title}
+    <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      {streams.map((s, i) => (
+        <li key={s.title} className={`border-t-[6px] pt-5 ${rules[i]}`}>
+          <h3 className="text-[23px] font-bold text-ink leading-tight">
+            {s.title}
           </h3>
-          <p className="mt-2 text-base">{detail ? offer.body : offer.short}</p>
+          <p className="mt-2 text-base">{detail ? s.body : s.short}</p>
         </li>
       ))}
-    </ol>
+    </ul>
   );
 }
 
 const who = [
   {
-    title: "Impact investors",
-    body:
-      "A small group of investors who want their capital to deliver lasting outcomes for people and places.",
-  },
-  {
     title: "Communities",
     body:
-      "Each project is owned locally by a community energy company (community benefit societies, co-operatives and Community Interest Companies) in England and Wales.",
+      "Community energy organisations in England and Wales: community benefit societies, co-operatives and Community Interest Companies, each rooted in a place.",
   },
   {
     title: "Partners",
     body:
-      "Local authorities and housing associations join us alongside the communities they serve.",
+      "Local authorities and housing associations, working alongside the communities they serve.",
+  },
+  {
+    title: "Funders",
+    body:
+      "Impact investors and corporates who want clean energy to reach communities that have the most to gain, with the outcomes reported.",
   },
 ];
 
@@ -71,9 +69,8 @@ export default function WhatWeDo() {
         <div className="wrap">
           <div className="grid lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-16 items-center">
             <p className="text-ink font-display font-semibold leading-tight text-[clamp(26px,3vw,40px)]">
-              We are focused on one thing: securing impact capital and managing
-              its deployment with communities, from first project to lasting
-              outcomes.
+              Our mission is to help communities found, finance, build, own and
+              operate smart local energy systems.
             </p>
             <figure>
               <img
@@ -86,8 +83,11 @@ export default function WhatWeDo() {
               </figcaption>
             </figure>
           </div>
-          <div className="mt-16">
-            <Steps detail />
+          <h2 className="mt-20 text-ink font-bold tracking-tight leading-none text-[clamp(30px,3.6vw,48px)]">
+            What we do
+          </h2>
+          <div className="mt-10">
+            <StreamCards detail />
           </div>
         </div>
       </section>

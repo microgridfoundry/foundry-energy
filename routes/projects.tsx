@@ -18,7 +18,7 @@ export default function Page() {
       <Nav />
       <PageHeader
         title="Building community energy infrastructure"
-        intro="Capital deployed and run with communities across England and Wales."
+        intro="Smart local energy systems we help communities run across England and Wales."
         image="/hazelmead-energy-centre.jpg"
         alt="Hazelmead's community battery compound beside its EV chargers"
         position="center"

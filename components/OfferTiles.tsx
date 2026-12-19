@@ -1,13 +1,13 @@
-import { Steps } from "./WhatWeDo.tsx";
+import { StreamCards } from "./WhatWeDo.tsx";
 
-/** Homepage "How we work": the four steps in one line each. */
+/** Homepage "What we do": the four streams in one line each. */
 export default function OfferTiles() {
   return (
     <section className="bg-white pt-26 pb-24">
       <div className="wrap">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2 className="text-ink font-bold tracking-tight leading-none text-[clamp(34px,4.4vw,60px)]">
-            How we work
+            What we do
           </h2>
           <a
             href="/how-we-work"
@@ -17,7 +17,7 @@ export default function OfferTiles() {
           </a>
         </div>
         <div className="mt-14">
-          <Steps />
+          <StreamCards />
         </div>
       </div>
     </section>
