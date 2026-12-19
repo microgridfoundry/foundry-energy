@@ -5,9 +5,9 @@ const groups = [
     rule: "border-brand",
     items: [
       {
-        title: "Skilled local teams",
+        title: "Upskilled local teams",
         body:
-          "Community energy organisations build capable teams of their own.",
+          "We help communities' own local teams build the skills to run their energy systems.",
       },
       {
         title: "Solar and storage",
@@ -19,7 +19,8 @@ const groups = [
       },
       {
         title: "Earnings kept locally",
-        body: "Most of what the batteries earn goes back to the community.",
+        body:
+          "Most of what batteries and other flexible energy assets earn goes back to the community.",
       },
     ],
   },
