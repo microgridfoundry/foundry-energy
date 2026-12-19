@@ -242,8 +242,8 @@ Fonts are served from `static/fonts/`.
 
 ## Links
 
-- Platform links ("Learn More", "Powered by") go to https://simtricity.ai —
-  simtricity.io no longer resolves.
+- Every mention of Simtricity links to https://simtricity.ai (use
+  `components/SimtricityLink.tsx`); simtricity.io no longer resolves.
 - Nav and footer link to pages (/projects, /how-we-work, /impact, /about,
   /contact), not in-page anchors.
 - Open item: footer "Privacy Policy" and "Terms of Service" link to `#` — no
