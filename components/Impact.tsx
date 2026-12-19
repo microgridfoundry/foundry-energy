@@ -20,7 +20,7 @@ const groups = [
       {
         title: "Earnings kept locally",
         body:
-          "Most of what batteries and other flexible energy assets earn goes back to the community.",
+          "Most of what flexible energy assets earn goes back to the community.",
       },
     ],
   },
